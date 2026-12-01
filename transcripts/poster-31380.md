@@ -1,0 +1,19 @@
+# Poster 31380
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/31380
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello, I'm Yinghuang. I'm going to share our work, genetically adversarial kinetics. Currently, vanilla genetic mergers and conditional genetic models with discrete labels have been well studied from both theoretical and empirical perspectives. This problem study a less explored problem of genetic modeling conditional preferences. Suppose we have training data sets.
+Considering various types of shoes with a uniform distribution, by incorporating human preference, like the people prefer shoes with a larger opening, the generated model here is expected to learn the distribution that allocates high density to high rent data while low density to low rent data like the boots here.
+We propose a framework called Generative Adversarial Ranking Nets (GARNett) for this problem. This framework is actually inspired by the GAN, which defines a virtual classification game between a discriminator and a generator.
+Similarly, our GANet defines a versatile GAN between two networks, but differently, we introduce the RINCO to model the human preference. So the RINCO will take a list of samples as the input and learn to predict the preference label. And also it would rank the generated sample at the bottom.
+Obviously, to change the generator, it first the wrinkle to rain generated sample at the top. We define our training objective based on this net function. The parts here defines the ground truth score vector that reflects the target preferences. And the RS here defines the predicate score vector.
+The objective is to align the predictive score vector with the ground truth score vector. A very significant contribution made by this work is to provide a theoretical insight for this new universal framework.
+We derived the optimal ranker in our GANet actually estimate a relativistic f-divergence between PU and PG here. This is quite different from the GAN that estimate the distribution divergence between the P data and PG. And also in our theoretical framework, we request the given score vector to be a arithmetic sequence.
+And this is quite common in real world case. For example, people usually would define the rating 1, 2, 3, 4 to reflect their preferences. And also we derived that for a sufficient large common difference, our Gartner can converge to the distribution of top-ranked data. Here shows the empirical study on MiniSt.
+And the cube calculates the top one probability of each digit, which is determined by the score vector. And the cube data calculates the proportion of generated digits. And we can see that with the large D, finally our GANet converts to only generate digit zero.
+With a smaller d, GANet would converge to a more uniform distribution. We also did some experiments with continuous properties. In this case, smiling faces are preferred, but incorporating preference into the genetic model, GANet finally converged to generate faces with the smiling score of a top 50% rank.
+This shows the case with mixture of preference. I have already demonstrated our framework, length of distribution of user preference data based on various preference and various properties. Currently, lots of work on different models with human preference. I know a recent work from the last year, Neuralips, has proved that this kind of model
+can converge to a distribution of top -ranked data. Our GANet still goes further beyond that. We demonstrate not only a converging to top-ranked data, our framework can learn a distribution that reflects the human preference in a final grant. Thank you.

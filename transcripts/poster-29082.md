@@ -1,0 +1,20 @@
+# Poster 29082
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/29082
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hi everyone, this is Tianyuan. I'm glad here to present our work, breaking the log1 over delta2 barrier, better-batched best-arm identification with adaptive grids. This is a joint work with Qin and Dongruo. Best-arm identification problem can be described as follows. We have a set of K arms with the reward distributions and unknown means.
+At each time step, we pull an arm and receive a random reward. Our goal is to identify the best arm with minimal number of samples. Best arm articulation finds a lot of applications such as clinical trial, online advertisement, and crowdsourcing.
+Here we focus on the batched BAI problem, which also has a lot of applications, such as in clinical trial, it takes some time to test the efficacy of a treatment on a patient, so we cannot conduct all the experiments in fully sequential since it's too time consuming.
+Instead, patients are usually grouped into batches, and each batch of patients are tested in a parallel manner. In online advertisement, there may be a large number of responses in every second. So we cannot update our strategy based on each response we received. Instead, we also update the strategy in batches.
+So in batch model, we are allowed to put multiple arms in a single batch, but the results of these pulls are revealed only at the end of the batch. The state-of-the-art method aims to achieve the sample complexity in order of in equation 1, which is known to be almost instance-optimal. In folks 19,
+The authors show that there exists a benign instance that for any algorithm that correctly solves the BAI problem with sample complexity showing in equation 1 requires at least log 1 over data 2 over log log 1 over data 2 batch. Here, data 2 is the gap between the base term and second base term.
+The sample answers also give an accuracy that almost matching this lower bound. Our research question is that, can we achieve the sample complexity in equation 1 while ensuring the instance -sensitive batched complexity? Here, instance-sensitive means that we want our batched complexity do not only depend on data 2 but depend on more parameters.
+Here is an intuitive example. m1 is the best arm, delta2 equals to 1 over square root n, delta3 equals to delta4 to delta n equals to 1 over 2. Professor's work requires log 1 over delta2 equals to log n base for this example.
+Our algorithm used an improved strategy. So in first stage, we can identify three to n sub-optimal arms since we pull them some constant number of times and this is sufficient to identify them as sub -optimal. In the second stage, since we have made n pulls in the first stage, so in the second stage we pull arm 1 and arm 2 n times each.
+And this is sufficiently to let us know that arm 1 is optimal. So we totally make n pulls and use two bets, which are both optimal. Now let us see the definition of instance-sensitive batch complexity. In the definition, LR is the number of pulls of each unimitated arms in R's page. It equals to four times the number of pulls of each unimitated arms in R's minus one page.
+plus the total number of posts for immediate arms divided the number of un-innovated arms. So when all the suboptimal arms are eliminated, the R_I is defined as the instance-sensitive batch complexity. The following theorem shows that our algorithm runs within R_I batch.
+And our sample complexity matches the instance's optimal sample complexity within logarithmic factors. We also extend our results to linear bandits, and our algorithm runs within RE -batch and achieves a near instance -optimal sample complexity. We also conduct our experiments in unreal data.
+The results show that our proposed algorithm consistently outperforms the successful immunization in the sample complexity and batch complexity trade-off. Thank you for attention.

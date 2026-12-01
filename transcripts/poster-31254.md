@@ -1,0 +1,21 @@
+# Poster 31254
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/31254
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+I'm Michael, and I'll be presenting regret-optimal list-replicable bandit learning matching upper and lower bounds. This is joint work with A. Pavan and Vin Vanil Chandran, Rosong Wang, and Lin F. Yang. We study the problem of replicability in the multi-arm bandit problem, or simply MAB problem.
+in the MAB problem, an MAB instance is a pair D comma T where D is a collection of K distributions called the arms, T is the horizon, and for each time step T is equal to 1 through T, the learner picks an arm A's T and receives an IID sample from DAT called the reward. And the goal of the learner is to maximize the expected total reward, equivalently minimize the expected reward.
+vector like that for an arm a we let mu sub a represent the mean of d sub a and we let mu star be the max mean across all arms and for an MAB algorithm m the regret of m is the difference between mu star and mu AT across all time steps
+The goal is to design M-A-B algorithms with little or to your regret with high probability. Thompson sampling, UCB, and phase elimination algorithms achieve a regret of square root KT, and we know that any M-A-B algorithm suffers at least square root KT regret.
+To define replicability, we first have to go through what a trace is. Any A that is an element of K to the T represents a possible arm sequence an algorithm might play. And we call any A that's an element of K to the T a trace. Thus, K to the T represents the set of all possible traces. Known MAB algorithms such as UCB are not replicable in the sense that each independent execution could result in a new trace.
+Yes. Ideally, we would like a replicable algorithm to play exactly one phase all the time. However, such a strong notion of replicability is impossible without suffering omega T regret. We consider a relaxed notion of replicability called list replicability introduced in DPVB23.
+Fixing an MAB input instance, an MAB algorithm induces a probability measure, PM, on the set of all possible traces as follows. PM of A is the probability that M plays the trace A, and PM of S, where S is a subset of K to the T, is the probability that M plays some trace in S.
+And we call an MAB algorithm L delta list replicable if for every MAB instance dt with k arms there exists a canonical set of traces sdt such that sdt is the size of sdt is at most L and the probability that M plays some trace in sdt is probably with at least one minus delta.
+We call the parameter L the list complexity. So we ask the question, what list complexity can we achieve while maintaining low regret? Our first result shows that it is possible to achieve a list complexity of 2 to the k while maintaining square root kt regret. And our next result achieves a list complexity of k over delta. And if delta is a constant, then the list complexity is linear in the number.
+However, we incur a k over delta factor in our regret.
+For our lower bound result, we show that there is no k minus 1 list replicable algorithm with little o of t regret. Interestingly, the proof of this theorem uses the cubical version of Sterner slash KKM lemma. Our next result shows that we can trade off list replicability for regret. For any b, we have a list complexity of k plus 1 to the b minus 1 while incurring a kt to the new factor in our regret where mu is approximately 2 to the negative b.
+This approach also extends to linear bandit setting.
+This slide summarizes our contributions, and as open problem, we ask the question, what is the optimal complexity for square root kt regret algorithms? Specifically, setting delta as 1 over k in our second algorithm results in a list complexity of k squared with regret k squared square root kt. Can we prove that a list complexity of omega k squared is a lower bound for square root kt regret algorithms?
+And we also ask the question is it possible to modify the UCB algorithm to achieve a low list complexity? Thank you.

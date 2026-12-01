@@ -1,0 +1,17 @@
+# Poster 29045
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/29045
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Welcome. In this work we consider distributed stochastic optimization problems where we want to minimize function f where f is the mean of functions fi and each fi either parameterized by some local data set di and each worker holds one function fi. So let me start with homogenized setting then when all workers have access to the same data set or when a phi is equal to f.
+And let's consider the setup where each worker calculates stochastic gradients, but the time required to calculate each stochastic gradient changes in every step. So here every block represents the time required to calculate one stochastic gradient, and it changes.
+So we consider standard assumption that function f is L-smooth. There exists f star, such as f star, and we work with unbiased stochastic gradients with sigma squared bounded variance. And we consider problem, non-convex problem, where we want to find point x such that this inequality holds.
+So what we know about this problem? So imagine that we have one or worker, then it will known that if we have one worker and the time required to collect one stochastic gradient doesn't change in every iteration, then it was shown that this is the optimal time complexity here.
+Then this result was generalized to end walkers where every walker has its own computational performance tau 1, tau 3, tau 2. Then it was shown that this is the optimal time complexity. So it was proved that there is some algorithm which is called now the D and the corresponding lower bound.
+So the question is, okay, but can we realize this result of the case when the time changes? And so in this work we propose a universal computation model. So the idea comes from the physics. So we know that energy is integral of power. So in our domain, the number of stochastic gradients calculated by worker in interval T1, T1 is the integral of V8 tau, where V8 is the...
+We call it a computational power. So let me consider some examples. So imagine that computational power doesn't change, then we get just straight lines here. However, if the computational powers of our workers changes, it can have lines looking like this, it can have periodic powers or even random outages. So some workers work, I don't know, for three seconds and then they randomly are outrage and then they start working again.
+So, for this Wiener -Schwarzschild model, we proved the optimal time complexity and showed that the optimal time complexity is equal to this formula, where T underscore is the recursive sequence defined in this way. At the same time, we not only proved the lower bound, but we also showed that it's made by the renown DD method.
+So in some cases we can get explicit formulas, so when the powers, the computational part don't change, we can get, we show that this is the optimal time complexity. Also we get exact formulas with nonlinear trends. So we extend also our result for heterogeneous setting where all workers have access to different data.
+And in this case, we also get the optimal time complexity, we prove the lower bound and show that this lower bound matches by Malay-SVD method. So here I present the optimal methods. Thank you.

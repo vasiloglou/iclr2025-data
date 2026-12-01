@@ -1,0 +1,19 @@
+# Poster 27869
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/27869
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone, I'm Xiaolin Hu from the Mathiner Center for Biomedical Imaging at MGH and Harvard Medical School. Today I'll be presenting our work titled Hierarchical Uncertainty Estimation for Learning-Based Registration in Neural Imaging. More details about my work can be found via this provided link.
+Our approach, Regression for Registration, is a CNN-based registration framework where we directly regress the coordinates. We combine coordinate regression loss using L1 loss and mask loss using dice loss. This setup integrates CNNs with registration networks, providing both efficiency and flexibility, allowing us to fit various functions as needed.
+Importantly, in this framework every voxel is treated as a key point, making the registration more precise. This work builds upon the registration by regressing regression RBR framework which was introduced by Karthik, myself and colleagues at Harvard Medical School. RBR represents the
+Thanks a flexible and interpretable approach to atlas registration as published in Mikai WI WIR 2024. Our current work extends this idea by incorporating hierarchical uncertainty estimation into the registration process. The first level of uncertainty in our framework comes from target regression.
+Instead of regressing only the mean coordinates, we also regress the standard deviations, providing an estimate of the uncertainty at each voxel. This allows us to quantify the confidence of our predictions, making the registration more robust and benefiting the downstream tasks. The second level of uncertainty involves weighted fitting.
+We introduce uncertainty-aware transformations, both parametric and non-parametric, that leverage estimated uncertainties to refine registration results. This step helps in adapting the transformations dynamically based on the reliability of the predictions. Beyond the registration itself, uncertainty estimation is crucial for downstream tasks.
+By incorporating uncertainty at multiple levels, we can enhance applications such as segmentation, disease prediction, and other neural imaging analysis. This hierarchical uncertainty framework ensures that decisions based on registered images are made with awareness of the associated confidence. Here we present the overall framework of our approach.
+It integrates uncertain estimation within the registration pipeline. The key components include coordinate regression, uncertain estimation, and applications to downstream tasks.
+We use a combination of the coordinate regression loss, mask loss, segmentation loss, and uncertainty loss to supervise the training of the whole network. This structured approach provides more reliable and interpretable registration results.
+We evaluated our method's performance with various registration baselines. The results demonstrate improved accuracy and robustness compared to traditional methods, highlighting the benefits of incorporating uncertainty estimation. We observe better alignment and reduced errors, especially in challenging cases where registration uncertainty plays a significant role.
+To further validate our approach, we conducted ablation studies. One key component we analyzed is the segmentation loss. The results showed that by incorporating segmentation dice loss, the proposed method consistently achieves better performance results compared to baselines.
+Thank you very much for your attention. All the related materials, including the papers, codes, slides can be found on my personal website and here is the QR code for my website. Thank you.

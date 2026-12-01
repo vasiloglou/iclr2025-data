@@ -1,0 +1,19 @@
+# Poster 28683
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/28683
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello, I'm Zizuo. Today I'm going to talk about acrylic paper first and accurate blend flexible docking. Here is the outline including background related work, motivation, methodology and experiments. So our task is molecular docking, also called protein ligand docking. The input is a protein 3D structure and molecule 3D structure to predict the docked molecule and protein complex.
+This is a very important application for drug discovery and drug design as well as the virtual screening and other applications. We compare the rigid docking with the flexible docking. The rigid docking assumes the protein is rigid. The protein structures remain unchanged during docking process. But the flexible docking relaxes the protein rigidity assumption to research the dynamic behaviors during the docking process.
+We summarize the existing related work from two perspectives. One is the technical perspective. The regression-based method directly to predict the dark structure by a single forward enjoying faster computational efficiency. The sampling-based methods use multi -round sampling to infer more accurate structures but have a low computational efficiency.
+Our motivation is that existing flexible docking methods struggle with low efficiency due to the sampling strategy. There is a research gap in exploring the potential of regression-based paradigm for flexible docking.
+So we have our problem, the blind effect blocking. The blind is that the pocket sides are unknown before the docking. The protein is flexible during the docking software, so we call the blind flexible docking. This is our proposed model, FAB-Flex, which is a regression-based multi-task framework.
+has three core modules to solve three sub-tasks of the blind effect flexible docking. The first module is the pocket prediction module which predict which residues to form the bounding pocket sites during the binary classification.
+After that, we have two docking modules, the ligand docking module to predict the hollow ligand structure and the pocket docking module to predict the hollow pocket structure and another iterative updated mechanism to promote prediction exchange for coordinated refinement. We use PDBBindV2020 as our benchmark and the evaluation metric is RMSD.
+From the leakage dynamics, you can see FB flags consistently outperform both traditional docking software and contemporary deep learning-based methods. And we can see for the recent flexible docking methods, dynamic band FB flags is faster than dynamic band. From the pocket RMSD, you can see FB flags have a positive effect on refining the pocket structures.
+From the pocket prediction results, we can see the pocket prediction module can accurately locate the bounding pocket sites. From the iterative update mechanism, we can see this mechanism is like a simulation process to promote the ligand to approach the true bounding position.
+From the case study, we can say the effectiveness of our proposed model to achieve a lower likelihood MSD and accurate structure. This is more case studies to show the effectiveness of our proposed model.
+We also make the video quality improvement from the cache score and the per buster. From the cache score and per buster, we can say the traditional docking source while VNet and Glide has a better video quality, but the deep learning based methods suffer from the quality problem.
+So I think this is a future direction in docking area to improve the physical validity of the deep learning based methods. This is my talk. Thank you very much.

@@ -1,0 +1,24 @@
+# Poster 30620
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/30620
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone, my name is Iman and today I'm going to present our work, GSM Symbolic.
+So a little bit of motivation. We know that LLMs have unlocked many potentials in the past few years and we want ideally to have an intelligent system that can do formal and logical reasoning and one good testbed for that is mathematical reasoning and GSM8K is a very popular benchmark because it includes simple grade school questions requiring basic operations such as addition and subtraction and multiplication. So here is an example of GSM8K.
+a data set. So if you look at the progress of GSMATK when it was released in 2021, we saw that after training on the train set of GSMATK, the 170B GPT -3 model got only 35 % performance on the test set. But fast forward to today, we see that 2 billion model getting nearly 40-50% accuracy.
+and larger models and neural models essentially saturating the benchmark into 80s and 90s.
+So the question is, has the reasoning capabilities of LLMs have really improved? And to answer that question, we took just some eight samples and we created template as you can see on the right. So for example, in this example, Sophie becomes name, nephew becomes family, 31 becomes X, and then each variable has some domain and there are some conditions that need to be satisfied. We don't change the logic of it.
+To pick up the question, we just changed the variable values.
+And if you look at the performance distribution, so if you create multiple GSM 8K live samples where the only difference is the numbers and names changed, we see that there is, first of all, huge variation in the performance. So depending on which name or number you're using, you can get up to 15 to 20 percent difference between different sets, even though the logic is essentially similar. And notably, we see that all of these models have.
+have roughly 3% or even more standard deviation so it's important to consider this when we are reporting progress on GEMSUM 8K. And most importantly we see that the reported current reported GEMSUM 8K numbers are lying heavily on the right side of the distribution and given the performance distribution we see in the blue curve it is highly unlikely that
+The GSM 8K performance comes from this distribution. Suggesting that there might be some contamination or overfitting. So we take a step back and instead of changing both values and names, we only change the names. So we keep the variables and the values numbers the same. And the intuition is that if you only change in a math question orange to banana.
+we don't expect the true reasoner to solve the question before now suddenly failed but we see that this is not the case and we see that for example Gemma 2.9b can depending on which name or object you use it can get anywhere between 84 to 94 percent accuracy and we also see that when we
+increase their question difficulty by adding one statement or two statements. Not only the performance drops, but you can see the performance shifts from right to left. We also see that the variation increases. So on GSMP2 where we only add two more statements to the question, we see that the performance, for example for Gemma 2-9B drops from
+80 % to 40% and even more recent and more stronger models start to lose performance when we move toward more difficult questions.
+This leads to another fundamental question that do really LLMs understand mathematical concepts? And to answer that we took GSM-8K samples and we added one clause to the question where it seems relevant to the question. So it's not a random clause, but it is inconsequential in a sense that this has nothing to do with the logic of the question.
+The fact that some QVs are smaller has nothing to do with the total number of QVs are picked by all of us. But we see that because models are trained to blindly follow this during the training, they try to convert this statement into a subtraction operation and this leads to huge performance drop, as we can see in this figure. So some models can lose nearly 60% performance drop from GSM.
+to jazz up and even a stronger model struggle with this benchmark.
+So in conclusion, we see that GSM-K questions are very simple, only for basic arithmetic operations, yet LLMs show a high variation on these questions. So it's not just about accuracy, it's also about the reliability of the LLMs we have. And we saw that given the current responses we have and the results, we believe that LLMs are not...
+I'm not currently capable of doing genuine formal logical reasoning, but still they are very useful if you does retrieval systems or databases. Thank you very much.

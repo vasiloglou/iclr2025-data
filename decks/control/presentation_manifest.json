@@ -1,0 +1,11 @@
+{
+  "generator": "conference_pipeline.publishing.reader_families",
+  "presentations": [
+    {
+      "id": "02_model_architectures",
+      "presentation_type": "topic-deep-dive",
+      "title": "Model Architectures"
+    }
+  ],
+  "schema_version": 1
+}

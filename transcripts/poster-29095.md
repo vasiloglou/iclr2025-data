@@ -1,0 +1,15 @@
+# Poster 29095
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/29095
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Good morning everybody. My name is Fabrizio Garutti and I'm a PhD student from the University of Modena and Reggio Emilia. Today I'll be presenting our work on Diffusion Transformers for Tabular Data Time Series Generation in which we use Diffusion Transformers to generate time series of heterogeneous tabular data. Tabular time series data plays a crucial role in various domains.
+including finance, healthcare and retail. However, real-world datasets are often restricted due to privacy concerns, making the synthetic data generation essential. Existing generative models such as GANs and Variational Autoencoders face challenges in handling both the heterogeneity of the values and the variable length of the time series.
+In contrast, autoregressive transformer approaches like TAP-GPT and the real TAP-Former provide some improvement but lack diversity and cannot generate tabular time series in an unconditional scenario. To solve this problem, we propose TAPIT, which combines latent diffusion model with transformer-based denoising network. In particular, we first encode individual tabular rows.
+By using an autographic variational autoencoder. In this way, we contrast the time series representation and we ensure that the intra-row dependencies are preserved. Then, the transformer of the noisy network models the inter-row dynamics by using the latent row representations.
+Moreover, different from previous work, our model explicitly predict the time series length instead of assuming fixed length input. Finally, we introduce another representation of the numerical field values, which is based on a variable range decimal representation. In this way, we can accurately generate values ranging from a few cents up to tens of millions.
+We conduct extensive experiments on six public datasets across different domains, using both the conditional and unconditional generation tasks. We also introduce a novel metric, the Machine Learning Detection Score, which evaluates the temporal coherence of an entire time series. Instead, previous metrics evaluated the generated data only at the individual roller.
+Using both our metric and traditional metrics, we show that update consistently and significantly outperforms the state-of-the-art models, achieving higher realism and diversity. In conclusion, we presented update, a latent diffusion model approach for tabular data time series generation, by using extensive experiments with six different public datasets.
+We showed the effectiveness of Taptic, which largely outperforms the other baseline in both conditional and unconditional tasks. In particular, Taptic is the first network showing results for unconditional generation of time series of tabular data with heterogeneous field values. Thank you very much for your attention.

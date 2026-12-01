@@ -1,0 +1,20 @@
+# Poster 28452
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/28452
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone and thank you for watching this video. I'm Haoping from Hong Kong University of Science and Technology Guangzhou. Today I will introduce our work SIMXRD, which was recently published at ICLR 2025. SIMXRD is a comprehensive powder X-ray diffraction database and benchmark designed for accelerates critical structure analysis.
+This project is led by Hong Kong UIC Guangzhou and Hong Kong UIC. AI-driven laboratory are poised to become pioneer in automatic and intelligent material synthesizers. To achieve this, material characterization, structure analysis and property optimization are essential. powder X-ray diffraction is a powerful and widely used technique for crystal identification and material discovery.
+When X-ray interact with the crystalline matter, they produce unique diffraction patterns. This makes XRD a crucial tool for observing materials' detailed structures.
+However, the lack of large -scale high-fidelity databases severely limited the development of the intelligent structure identification. Due to the high cost of experimental XRD measurements, using raw experimental data to train a machine learning model remains impractical. To address these challenges, we developed high-fidelity simulated data and a solution.
+Our results demonstrate no observable difference in model performance between simulated and experimental test datasets, validating the high quality of our data.
+Furthermore, we introduce the largest -span benchmark in this field, highlighting challenges such as class imbalance and auto-live classification. We also propose strategies to tackle these issues, both from the model architecture and training perspective.
+Our key results are summarized here. Experimental XRD are influenced by both the intrinsic crystal structures and the critical factors such as the sample conditions and the instrumental parameters. To better model this complex complexity, we proposed PIECEXRD, a novel XRD simulation tool that systematically incorporates physical conditions such as
+a stress, temperature, rotation and instrumental geometry generally high fidelity sensor size data. A case study comparing experimental and simulated XRD pattern demonstrates that our generated profile closely resemble real experimental measurements. Furthermore, by modifying
+For the co-parameters, we can generalize diverse accelerated patterns corresponding to different experimental conditions. We also validate our data side quality by demonstrating its high general ability in real experimental data sets. This slide presents a size of the performance of various machine learning models on two fundamental X-ray -based structure analysis tasks.
+I can see the first is the in-lab classification, which generating cross difference experimental environments from the same set of crystal. The second is out-of-lab classification, predicting previously unseen crystal structures. It's a more challenging yet crucial task for novel crystal discovery. We compare three major type of models.
+The thin base models, the recluse models like RN, LSTM, GRU, etc. and the transformer base models. Our results reveal several key insights like the thin without pulling layers perform better on auxiliary data and
+The bi -directional recursive model generally yields superior performance. In conclusion, C-Max Rd served as a comprehensive powder XRD database and benchmark, significantly promoting intelligence, material analysis and optimization.
+This work established a generalized workflow, encouraged model innovations, and making powder XRD as an emerging sequence data type for AI research. We believe our finding provides valuable insights in the current progress of the XRD-based structure analysis, benefiting the broader material science and AI communities. Thank you for your attention.

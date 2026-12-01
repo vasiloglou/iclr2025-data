@@ -1,0 +1,20 @@
+# Poster 27930
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/27930
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone, it's a pleasure to meet you all at the ICLEAR 2025. I feel privileged to have the opportunity today to present the most recent work from our team, Visual01, Understanding Ambiguous Instructions via Multimodal, Multiturn, Child Source Reasoning. I am Ming Han Ni from the Hong Kong Polytechnic University. Now I'd like to share our work with you.
+As large -scale models evolve, language instructions are increasingly utilized in multimodal tasks due to human language habits. This instruction often contains ambiguities in real-world scenarios. However, even highly intelligent large models exhibit observable performance limitations on ambiguous instructions. We are weak.
+Reasoning ability of ambiguation can lead to errors. Based on this, we propose the visual O1, which simulates human multimodal multiturn reasoning to gain instential for high intelligent models or empirical for general intelligent models experience in order to understand ambiguous instruction. Now let's take a look at visual O1. Visual O1 introduces...
+Multimodal multi-turn chatbots to understand ambiguity with a essential experience for high intelligent models to generate the correct answer directly and b. empirical experience for general intelligent models to transform ambiguous instruction into clear instructions and then generates the correct answer.
+Initial intentional and empirical experience develops during influence and one-time optimization stage.
+How does our method help the model better understand ambiguous instructions? As in the figure, our approach aids the model in understanding ambiguous instructions by incorporating visual one, which enhances the accuracy of instructions, thereby enabling more effective segmentation. Please note that ambiguous instruction may contain typos.
+Visual One demonstrates remarkable generalizability across various tasks. To further validate this, we apply Visual One to a complex multi-modal task, visual synthesizing. For image synthesizing, we choose the state-of-the-art model DALL -E 3. As shown in the figure, we notice that even the most advanced models often misunderstand.
+an ambiguous instruction in human interactions, whereas visual one substantially elevates these issues. Now let's move into challenging case. Inspired by the theory of mind, we design a very challenging cases in figure. We comply GPT -4O, GPT-4O plus COT and our visual O1. Visual O1 correctly understands that the question
+was actually asking what Lisa threw the liquid in the glass cup was. Then noticing the amusing note left by Lisa on the table, it inferred that Lisa intentionally mislabeled the items thus it realized that Lisa knew the cup contained water and gave the correct answer.
+A water correctly interrupting the ambiguous command in the multi-modal context.
+To conclude, we reveal the capability of multi-modal models in analyzing and executing ambiguous instruction by setting up a novel benchmark for understanding ambiguous instruction in virus multi -modal tasks. We propose Visual O1, a multi-modal multi-term trial-of-sort reasoning method to build up essential or empirical experience for high intelligent or general intelligent models.
+enabling them to correctly understand ambiguous instructions. Experimental results show that our method improves the performance of models with varying intelligence levels on ambiguous instruction data sets and enhances their performance on general data sets.
+That's all for our visual one, understanding ambiguous instructions via multi-modal multi-turn chatbot reasoning. Our code and dataset has been open sourced on GitHub. If you have any questions for discussion, please feel free to contact me through the address on the screen. Thank you for your listening.

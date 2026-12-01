@@ -1,0 +1,21 @@
+# Poster 28293
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/28293
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone, my name is Ya-Zheng Liu from the Hong Kong University of Science and Technology, Guangzhou. It is a great honor to present our work. In the real world, graph structures are dynamic. For example, the weight of edges will change in normal detection and social networks. These changes impact the model's prediction. We aim to select important changes elements to explain model prediction shifts.
+For explanations, we need to consider two metrics, interpretability and fidelity. There is often a trade-off between these two factors. We consider three types of explanations and show their fidelity and interpretability to balance these two factors with lack of important loyal edges as explanation.
+Existing methods first calculate the contribution of message flows, then they use average function to map contributions to loyal edges. Finally, they select the top k loyal edges as the explanation. However, this method cannot directly apply to dynamic graphs. First, existing methods compute the contribution at a static graph rather than the evolving graph. Second, the loyal edges in message flows may contribute differently.
+So Tableau case selection cannot faithfully extend the prediction.
+To address this challenge, we choose a framework using a toy example. ZJ denotes the logits for target knowledge. First, we compute the contributions of message flow. We ensure that the sum of all contributions equals to the delta ZJ. Second, we use the Shapley value to map the contribution of message flows to loyal edges. Due to the efficiency of Shapley values, the sum of contributions of all changed loyal edges to the delta ZJ.
+I just add equal to delta Zj. Finally, using this probability, we formulate an objective function by minimizing the KL divergence to select a small subset of K loyal edges. These loyal edges can explain why the target node's prediction probability change.
+For the calculation of contribution of values of message flows, we decompose the contribution values. Based on the idea of chain rule, we can get the contribution value. We extend the deep lift method to the graph model to obtain the contribution value of message flows.
+To fairly attribute the contribution of message flows, we use the Shapley value. The player set is all loyal edges with the changed width. There are four possible S. Given the message flow, if the loyal edges is in S, the weight in message flows is the same in G1. Well, if the loyal edges is not in S, the weight in the message flows is the same in G0. Thus, each S corresponds to a message flow. The contribution value of message flows is the VS.
+Then we calculate the contribution value of each lawyer edges according to the Shapley value. The Shapley value holds the efficiency of probabilities.
+Based on the property that the sum of the contribution of loyal edges is equal to the difference in the largest of the candidate nodes, we can derive the KL divergence and define an objective function. By solving this optimization problem, we select a small number of loyal edges that feasibly explain the evolution of model prediction. We evaluate the performance of our proposed method on 11 datasets.
+that including on the classification, link prediction and graph classification. With vector field baselines, the fidelity and accuracy of explanation are evaluated. Evolution metrics. In node classification tasks, our methods have better explanation fidelity. In the link prediction task, our methods have better faithfulness. In the graph classification task, our methods have better fidelity.
+We also test the running time, the overall time remains manageable.
+We provide the case study. The original graph data has a motif structure and we destroyed the motif by deleting the edges 12-13. The results show that only our methods can identify the 12-13 as the explanation. We test the accuracy of our explanations. Our method has an explanation accuracy of over 95%, significantly better than other baseline methods.
+Thanks for listening.

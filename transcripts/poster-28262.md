@@ -1,0 +1,19 @@
+# Poster 28262
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/28262
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone, thank you for joining me. My name is Pegah Golestane and I'm a PhD student at Hamburg University at Math Department. My work primarily awards around theory and application in deep learning. I'm very excited to share our work on a fundamental and important question in deep learning. My co-authors, Professor Lidaga and Dr. Terry and I.
+In this study, we have investigated the question that how many samples are needed to train a deep neural network. Generally speaking, our both theory and application shows that deep learning or data hunger. In a sense that if we need to increase the accuracy of our neural network by a factor of two, we need to…
+Increase the data volume by a factor of four and if we compare this result with some results for example in linear regression we can conclude that actually deep learning needs much more data than linear regression. Now have a look on the exact question in this study and how we get the result.
+The question can be also interpreted from mathematical and statistical point of view that a minimax lower bound rate for the risk of preliminar networks. And the question is that can we improve the generalization error rate from one over square root of n to one over n or not? Because there are some...
+Those that provide some upper bounds and their bounds, their upper bounds scale over the square root of n. The most recent one is a work by Taheri et al. that their bound has a logarithmic factor of the number of parameters and apart from those upper bounds, we have some
+I mean like slower bounds but they only work on shallow neural networks and they consider sinusoidal activation functions or linear activation functions. So the main contribution of our work is that we use a variant of sinus method based on local parking to establish a lower bound for minimum exploration bound for the risk of renewal-free forward neural networks that this rate
+Depends on the local heat making factor of dimension of the network and depends on the sparsity level of the parameter space and it matches the recent upper bounds and we also support our theoretical results with some empirical results.
+And a specific knowledge before the first step, find a lower bound for the packing number of deep pre-lunar networks, spaces. So have a look on the regression model that the first step is an unknown neural network and our input has a normal distributions and our inputs and the noises are independent and this is the neural network.
+And because theta would add an activation function, then we define a parameter space and we add some sparsity to the network from the elbow norm constraint on the weights. Then based on these explanations, we set up our minimax. And at the end of the day, our minimax setting is based on the fifth formula.
+Then a minimax lower bound for a logit forward neural networks can be as the seventh formula and as we can see we have the notion of the dimension of the network and V of F as the sparsity of the network. Along the way we also find a lower bound for the packing number of a logit forward neural networks that actually
+It also a perspective on how complexity grows relates to the network size and sparsity level. We also do some empirical studies and consider classification and regression. These are the results. And as we can see, lower SQRT of 10 is a better fit. And these are the numerical results.
+Thank you so much for your attention. If you have any questions, please feel free to reach us. We are looking forward for your thoughts and your feedbacks.

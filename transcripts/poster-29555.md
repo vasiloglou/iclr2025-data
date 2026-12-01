@@ -1,0 +1,21 @@
+# Poster 29555
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/29555
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone. Today I will introduce VM2Vac work. This work is a collaboration between the University of Waterloo and Salesforce. The motivation here is two key challenges for text plus image embeddings. The first is
+The next of standardized benchmark for testing multimodal and multitasking embeddings. Currently, most multimodal embeddings are evaluated on single tasks, such as classification or retrieval.
+The other part challenge is existing multimodel embedding models have limited reasoning and generalization abilities when dealing with the complexity of diverse inputs, such as different combinations of text plus image modalities. To address the first challenge, we have introduced MME blob.
+Which stands for massive model embedding benchmark, it is a comprehensive benchmark for multi-model embeddings. It contains 36 tasks spanning four task types, retrieval, classification, Q&A and visual grounding. All tasks in MME-B are converted and formulated as ranking problems. The goal is to rank the correct target higher than incorrect ones. In classification task,
+All possible labels are treated as candidates in a weekly retrieval re-jogging task. Each test case includes 1 ,000 negative examples. This design is to balance effectiveness and efficiency of the benchmark.
+We select 20 out of 36 tasks in our training data and the remaining 16 datasets are out of distribution dataset only used for evaluation. Here are some examples. For example, for this news domain classification task, the query contains a news image, the title of this news, and an instruction.
+And the target side is different domain labels. For VQA task, the core side contains instruction, an image, and a question which is related to this image. And the target side is the answer. For multimodal retrieval task, there are different types of modalities. Here this example shows text to image retrieval.
+From the query side, it contains an instruction and a dialogue, and from the target side, it contains images. The last category is visual grounding. The query side contains instruction and image and a query text which refers to part of this image, and the target side is different crop of this image, and you need to select the correct one.
+To address the second challenge we mentioned before, we also developed VRM2Rec, which is an embedding model which is built on top of pre -trained VRM. It produces fixed dimension vectors for any combination of image and text, and it is trained with contrastive learning using 20 MME training datasets.
+Here is the examples we have different version of VM2 back which is trained on top of 5C.5 V lava next and the chain one two and it has show strong performance across both in-domain and out-of-domain task showing casings well to the next good performance
+Here are some validation studies. First is four model controlling with Laura. We have proved that lower model consistently outperform four model controlling across most tasks if the setup is correct. And also Laura may help prevent overfitting.
+The second finding is key scaling factors influencing performance a lot. Here we have two ablation studies on three important key factors. First is batch size, the second is training steps, and the third one is number of image crops. The third ablation is on meta-task generalization. We have found that training on individual task categories outperforms training on all tasks combined.
+Since there might be some conflicts between different tasks, and training on retrieval tasks yields the best across-task generalization, we guess the different modalities contained in retrieval tasks will be helpful for this generalization.
+The fourth findings is the impact of instructions. We expect to see that VM to VAC could achieve better results when including diverse instructions for each task. We have released all our models and data set on Hugging Face and also our code base on GitHub. Welcome to try. Thank you.

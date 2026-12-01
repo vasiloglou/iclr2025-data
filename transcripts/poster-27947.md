@@ -1,0 +1,19 @@
+# Poster 27947
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/27947
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone, I will be presenting our work on counterfactual realizability, and this is joint work with Elias Barenboim. This is a work on causal reasoning, and the formalism we use is Structural Causal Models and the Pearl Causal Hierarchy based on the works of Judea Pearl.
+The question that we ask in this work is, from which distributions is it possible to draw physical samples in principle when the SCM is unknown? Layer 1 and Layer 2 of the PCH corresponding to observational and interventional distributions are widely acknowledged to be realizable.
+L1 simply by observing the system and L2 through randomized control trials or other Fisherian randomizations of treatment variables. Layer 3 or counterfactual distributions is generally believed to be inferable only through identification methods, not by experimentation.
+However, there is at least one counterfactual distribution that can be experimentally realized, and this was established in an important paper from 2015 from the causal RL literature. The question that we answer therefore is, is there a similar clever way to directly sample from other counterfactual distributions as well, or is this the limit?
+In other words, how far up the pCH can we go in principle through experimentation? Now note that we are only working in environments where we do not assume full observability.
+Our first contribution is to define a new experimental procedure that an agent can perform in the real world. Over and above Fisherian randomizations of treatment, we define counterfactual randomization, which is randomly fixing the value of a treatment as perceived by a child variable.
+So we intervene on the perception of a treatment. We could also think of this as interventions not on the node in a graph, but rather along the edge on the graph. And we provide several examples in the paper to illustrate what we mean. We also note that this subsumes many previous similar notions from the literature.
+The second contribution once we've established this is to define realizability of a distribution formally and to develop an algorithm, the CTF realize algorithm, which returns an IID sample from the distribution if and only if it is realizable. In other words, a complete criterion for when a layer three distribution is realizable. We further distill this into a graphic.
+graphical criterion to characterize which counterfactual distributions are realizable, thus answering the question that we started off with of how far up the pch can we go through experimentation. As an interesting point
+This result subsumes the so-called fundamental problem of causal inference, or FPCI, which we note is actually a special case and is not fully general, and we provide an example from our paper where our method is able to disambiguate between these two graphs for realizability of a query, but the FPCI is not able to do so.
+And finally, we use examples from causal fairness and causal reinforcement learning to motivate the applications of counterfactual experimentation. And we highlight that ignoring these possibilities could lead to catastrophically suboptimal results.
+Why is this important? Because our result reveals something foundational about the limits of our ability to learn about a system through black box experimentation. And as we mentioned, ignoring the possibility of counterfactual experimentation could lead to severely suboptimal or unfair results, as we highlight through numerous examples in our work. Thank you for listening.

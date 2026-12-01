@@ -1,0 +1,19 @@
+# Poster 30766
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/30766
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone, my name is Tuan. Today I will present about our ICO R paper, Federated Domain Generalization via Data-free on Server Gradient Matching. So, I first want to describe the concept of Federated Domain Generalization, like Federated Learning. In Federated Domain Generalization, multiple clients collaboratively train a model on their local datasets.
+However, in fractal domains and regions, clients may have domain-specific difference like difference in Irish style. In fractal domains and regions, the objective is to learn the domain invariant representation that ensures the robust generalization across diverse environments.
+And ensuring that the performance on unseen test domains is as good as the performance on the train domains. To understand the threat domain generalization concepts and the drawbacks of applying the current domain generalization approach to threat domain generalizations, we first revisit the optimization problems of FBG.
+As we can see that the generalization gap of an unseen domain can be decomposed into components referred to as the local risk, domain divergence gap due to the finished sampling, and optimal joint risk.
+Among all components, the domain divergence is the most crucial part for the optimization problem of federated domains and realizations. One of the most common solution for domain realization and federated domain realization is reducing the domain divergence.
+However, infrared-driven generation requires data accessibility among users, which induce the communication overhead and privacy concern. So, how to make the room model trained on the heterogeneous network domains can generalize to new unseen domains in the distributed network settings?
+To achieve the requirements of minimizing the domain divergence without sharing data among users, we consider two things: the unsupervised optimization and leveraging the gradients as data. Therefore, we reconsider the plated domain generalization optimization problems. Specifically, we consider the domain divergence as a diversion among the local gradients between users.
+By doing so, we can exploit the local gradient trajectories at the server to estimate the domain divergence. Therefore, we do not need for the data sharing among users. As a consequence, we can achieve the communication efficiency and mitigate the privacy concerns. The detail of our algorithm, FedOMG, can be presented as in the figure.
+As we can see from the figure, our purpose on server gradient matching consists of two components, the gradient matching and the subspace regularizations. In the gradient matching part, our aim is to maximize the total cosine similarity among clients. Therefore, each client must fight for themselves to achieve the best updated policy for them.
+The best update policy for each user means that there are less negative transfers from other clients to the clients in the FDG system. Meanwhile, the search space regularization is designed to mitigate the risk of the aggregate gradient to become biased towards the dominant local gradient, which may cause overfitting.
+To illustrate the efficiency of our proposed PET-OMG, we designed an illustrative toy task with three parameter network. As we can see from the toy task, our proposed PET-OMG can achieve the significantly smaller diversion among the gradient trajectories compared to other methods.
+This satisfies the efficiency of gradient matching in latent domain generalization setting. The results reveal the robustness of our proposed method and also the efficiency when integrating the FedOMG into other baseline. Thank you for watching.

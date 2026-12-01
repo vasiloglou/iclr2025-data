@@ -1,0 +1,20 @@
+# Poster 28509
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/28509
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello, everyone. I'm very excited to introduce our work accepted at ICLEAR 2025, the CIGI bench, clue-graded question answering benchmark for long video understanding. In recent years, multimodal large models have made impressive progress, but their actual reasoning abilities, especially over long videos, remain questionable.
+Existing benchmarks tends to focus on either short video semantic tasks or long video multiple choice QA. The problem is, models can often get the right answers by using simply elimination strategies or pattern matching rather than truly understand the video.
+This leads to inflated performance metrics that don't reflect the actual reasoning abilities. For example, in the right picture, even though the model outputs the correct answer, the clue interval doesn't match the ground truth interval, we can assume that this answer is guessed by the model.
+To ingest this, we propose the CG Bench, a benchmark specifically designed to test whether models can locate and reason over key clues distributed across long videos. Our benchmark is built around clue, question, answer triplets. For every question, we manually annotate the precise time intervals within the video that are necessary to answer it.
+On average, disclue segments are about 19 seconds long. We also designed a comprehensive taxonomy of questions covering perception-based tasks, reasoning-based tasks, and hallucination detection tasks. To evaluate the models more rigorously, the CGBench employs both black boxes and white box evaluation mechanisms.
+In the white box setting, we ask model to explicitly point out the clue segments that support their answers and we use temporal IOU to score their localization accuracy. In the black box setting, we measure how well models recover clues indirectly through a matrix we call clue recovery rate and we include both multiple choice and open-ended QA format.
+Harvard dataset includes over 1,200 videos, each longer than 10 minutes and some up to 8 minutes. The total duration exceeds 33 ,000 minutes. The videos are drawn from 14 high-level categories, 171 subcategories, and over 600 fine-grained topics, ensuring high content diversity. We provide more than 12,000 QA pairs.
+each with a line closed, and the data set covers visual content, subtitles, and audio making it truly multi-modal resources. We benchmarked several SOTA models including GPT-4, Gemini 1.5 Pro, and Cuban-2VL. The results are quite revealing.
+For multiple -choice QA on 128-frame sampled clips, GPT-4 achieved 45.2% accuracy. However, when we also require the model to correctly localize the supporting clues, its performance dropped drastically, achieving only 4.38% for correct answer with IOU greater than zero, and merely 5.62%.
+mean I_OU in white-box evaluation. Open-source models perform even worse. And for open-ended questions, GPT-4 also carries just 39 .5%.
+We also conducted ablation study such as video length, frame sampling density, and modality contribution. We found that longer videos significantly reduce models' performance. Increasing frame samples helps, but with diminishing returns. Visual content remains the most critical modality, while subtitles offer more moderate boosts.
+In conclusion, the Siege Bench reveals a large gap between current model performance and true reasoning requirements in long video understanding, marks the beginning of a new era in general video understanding evaluation with clue-based reasoning as its core, providing a reliable tool for evaluating and proving the true reasoning capabilities of multi-model large models.
+Our benchmark also points out key directions for future research, including better clue retrieval, improved long-range reasoning, and stronger multi-modal integration. And that's all for the presentation. Thank you.

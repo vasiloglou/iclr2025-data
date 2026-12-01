@@ -1,0 +1,19 @@
+# Poster 30523
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/30523
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone, my name is Zeng Wei-Yao. Now I'm going to share our work on Stochastic Consistency Regularization on Sensity for Improved Speech Recognition. Currently end -to-end ASR approaches mainly include CDC, Transducer and Hybrid System, called CTCZAD.
+Among these methods, this is the simplest one and most efficient one. However, CCC overlaps behind transducer and CCAAD system in recognition performance. Our proposed method of CICCC is very simple. For the same input Mel spectrogram, we apply different type of augmentation on that.
+Getting two different augmented views, then we pass them into a shared encoder. Finally, we infer the consistency regularization on the two augmented CZ distributions. We provide explanations from three different perspectives. The first point is self-distillation. When we use drop-based methods for training, we implicitly learn the examples models and we get an example for evidence.
+Scenarios performance evaluation meeting these random sample, random sub-models. Using different augmented views is positive sub-models to vary the aspects of input data. This enhances their prediction diversity, getting richer knowledge transfer. This is verified by our operation experiment. For example, no larger time asking and no different augmented views both get worse results.
+The second point is mask prediction. Since the AC requests the frames within the mask regions in each branch to predict the corresponding token distributions, this is similar to the mask-based self -supervised methods.
+This video we have here can encourage the model to capture the contextual representation. Using different augmented views in CICC can improve the quality of the provided target distributions for these mask predictions. Using larger amount of time masking can further enhance the contextual representation learning through this behavior. In our evaluation experiment, we showed that no larger time masking and no different augmented views both get worse result.
+Using large amount of frequency masking leads to slightly worse results. In CDC baseline system, using large amount of time masking get worse results. The last point is PIG suppression. Like in previous study, we also showed that CDC tends to learn extremely PIG distributions. This suggests potential overfitting.
+Scassi suggests a model to learn the average of their prediction by getting smooth distributions, this reduces overconfidence, getting better generalization ability. Inspired by this, we also propose another simple method called smooth regularized CC. Compared to the unscissi -based line, Scassi learns smoother distributions and significantly improve their recognition performance.
+The SSIC which aims to learn smoother CDC distributions also surpasses the basic method while getting a much larger average duration of the non-breaking tokens. The straightforward method to improve the synthesis performance is to use
+On zero head for joint retraining like using an ID head or forensics user head, we showed that our proposed method can outperform these two methods by a large margin. We conduct experiments on three commonly available datasets, degree speech dataset.
+Here we show one dataset and we got speech dataset. On these three datasets, we get news day of the art results. We show that CRCDC can match or outperform the performance of transducer and CCA-AD system. We also showed that using CRCDC for joint training can further improve the performance of transducer and CCA-AD system.
+Okay, that's all my report. If you have further questions, please contact us by email or make the issues on GitHub. Thank you.

@@ -1,0 +1,19 @@
+# Poster 28642
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/28642
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone, I'm Chushu Huang, and today I will present our Iclear 2025 work titled ConRORRA, a competitive learning approach for enhancing LORA. LORA is a widely used parameter -efficient fine-tuning method and works well for many tasks by updating a small number of low-rank matrices. But training just one LORA component in the conventional way can be limiting.
+Often, as struggles to fully capture the complexity of the task, you might think just increasing the rank to gain more capacity. But that comes with a price: more parameters, longer training, and sometimes overfitting, with no guarantee of better performance.
+So here is our insight. Instead of making one Laura bigger, why not just train multiple smaller Laura that compete with each other during training? Each one tries to outperform the others, encouraging diversity and robustness. At the end, we select the best one, the winner and useful inference.
+Our goal is to unlock the full potential of low-rank adaptation not by increasing size but by introducing structured computation into the training process. So here is how Colora works. We initialize K-Lora component, always rank R. A lightweight Lora selector computes similarity between the input and each component's embedding.
+At each step, the selector picks the most suitable components, encouraging them to compete and improve. And after training, we select single LORA winner for inference. The key idea here is better adaptation through competition without increasing rank. We optimize a total loss with three parts. First, the standard language model loss used to train each LORA component.
+Second, an alignment loss which applies the selector's preference to each rollout update. And third, pairwise loss which aligns the selector's preferences with actual performance ranking. We also apply an adversary strategy to smoothly increase the selector's influence over time. Together, these components help Colora to learn both stronger adapters and a smarter selector.
+We evaluate Colora on three benchmark. On eight common sense reasoning tasks, Colora with k equal to 2 and r equal to 8 achieves the best performance.
+Outperforming even lower with much larger rank using few parameters on MRRU could lower up again beats Aurora baseline, and on COVE AI2, personalized dialogue generation task, a score higher across room, natural, rouge, and burst scores. This result shows that competitive learning even with smaller rank yields stronger performance and better adaptation.
+We also did a range of ablation to analysis the framework.
+When we remove any of the loss term like alignment loss or a pairwise loss performance drop noticeably without the selector it collapses. This confirms each component's importance. Interestingly, we found the best performance with k equal to two lower components. Adding more doesn't always help. It can introduce noise and redundancy. And importantly, the LORA let us select the
+I choose this at the end as always the best performer validating the entire competition process. To summarize, CORORA enhanced LoraBot introduced competition during training. A trained multiple same-ranked adapter to compete, encouraging each to improve and then select the best for inference.
+As outperformed high-rank RORAS, they parameter efficient and bring significant gain across diverse tasks. In the future, we are excited to give a strong competitive learning for out-of-fine-tuning methods. You can find our paper and code at the link here. Thank you very much for listening.

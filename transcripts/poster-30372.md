@@ -1,0 +1,14 @@
+# Poster 30372
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/30372
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hi everyone, I'm Jan. And I'm Yuav. We're going to present our work titled Topological Blind Spots, Understanding and Extending Topological Deep Learning Through the Lens of Expressivity. This is a collaboration with Guy Bar-Shalom, Fabrizio Frasca, Michael Bronstein, and Haggai Maron.
+Topology is the study of shapes under continuous deformations. More specifically, we care about properties of shapes that are preserved under things like stretching, bending, twisting and more, but not tearing or cutting up the space. We are going to discuss topological deep learning, or TDL, which applies deep learning methods to topological objects such as cellular or combinatorial complexes.
+For example, we can represent molecules as combinatorial complexes by thinking of atoms as zero cells, bonds as one cells, and rings and functional groups as higher order cells. The main architecture used in TDL is higher-order message passing, which is a direct generalization of standard graph message passing. The update rule is described by the following equation, which aggregates messages on various connectivity structures induced by the topology.
+Going back to the premise of TDL, we investigate whether current methods can fully leverage the topology of the underlying object. As message passing for graph networks is known to have expressivity limitations, often failing to distinguish simple non-isomorphic graphs, it's natural to ask whether similar phenomena persists for higher order message passing. More concretely, we focus on questions of the type, can a TDL model assign different representations to different topological objects?
+Surprisingly, we find that in many cases the answer is no. We find examples of topological objects differing in fundamental topological invariants which are indistinguishable by higher order message passing. For example, a thin torus and a thick torus, depicted in blue, have different diameters, yet they're indistinguishable.
+A cylinder and a Mobius strip depicted in pink are indistinguishable despite the fact that the cylinder is orientable while the Mobius strip is not. A single torus and a pair of disjoint or eye depicted in purple have different homology groups across all non-trivial orders but cannot be differentiated by message passing models.
+To integrate these expositivity limitations, we draw inspiration from powerful GNN architectures such as Subgraph Neural Networks and IGNs, and extend them to support topological objects. We then prove and empirically demonstrate that the resulting architectures are strictly more powerful than higher-order message passing. Thank you.

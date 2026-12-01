@@ -1,0 +1,21 @@
+# Poster 28622
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/28622
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone, my name is Fangkai and I'm glad to be here to share our recent work, Preference Optimization for Reasoning with Feedback. Recently, we are all surprised by the big advances brought by pure reinforcement learning and verifiable outcomes for reasoning, which includes the work of DeepSeqR1, KimiKY.5, and OpenASO103.
+So the question is that can we always rely on human labeling? So currently math is relatively a domain with abundant resources and because mathematical skill is coalescing in our human education and we can refer to it as that if it is easier to be verified then it is possible for outcomes if we are accessible to outcome we have access to outcome
+As towards computational vision, it is easier for scaling. One native example here is competition level programming. So for example, Codeforces, as one of the largest online competition programming platform, it has only around 10k questions. And the Google Unit tests are always private to avoid being hacked.
+So here we introduce the definition of pseudo-feedback. In this paper we only we have considered two kinds two types of pseudo-feedback. The first is all common notation from by from tier LMs such as VT4 and the other one is all common notation by the model itself through self-consistency.
+Since there is already some work on mass using a self-consistency to construct pseudo-feedback, here we only show the example of competition programming. So first on the left side there is a question to write an additional algorithm for vectors. So here we first sample several solutions from the policy model and then we ask another LM to generate some groups of test case inputs. And for each test case of inputs we can
+executes these programs to obtain the corresponding outputs and employs self-consistency over the output space to obtain the voted pseudo output. And finally we will get several groups of input output pairs and we can use these pseudo input output pairs to verify the correctness of our sample solutions.
+Here we like to show our results. First, by comparing the frontier model-based feedback and the supervised fine-tuning baseline, we can show that the supervised feedback can help achieve significant improvements. And secondly, by comparing the model using continued pre-training based on the self-generated feedback, we can still observe significant improvements. And the top-performing models can...
+I should compare with performance with 24 Turbo.
+Yeah, so now let's see the results on color generation. So first, a similar conclusion still holds that using the frontiers through feedback, the feedback from frontier LMs, we can achieve significant improvements compared with supervised-based fine-tuning baseline. And also by comparing the model with those models optimized under the ground truth feedback.
+We can still observe some improvements. This is because when using a feedback, we can easily scale the amount of test cases to provide more robust feedback.
+Yeah, also we can show we can see that by using the by continue training we can still observe consistent improvements of core different iterations and we also show the results on a local bench and we can see that our top performing model can achieve compare performance with cloud 3 high cool
+Yes, so here we also explore the effects of improving confidence for example filtering. As we can as showing in the figure we can find that by continuously improve the confidence score for filtering
+For filtering the constructive pairs, we can significantly reduce the false positive rates during deep view training, which further improves the quality of pseudo-feedback.
+And finally, we have also explored the effects of scaling test cases as we talked earlier. So the one advantage of student feedback is that we can easily scale the amount of test case inputs to further improve the quality of the student feedback. Okay, that's all. Thank you very much.

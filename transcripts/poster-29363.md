@@ -1,0 +1,18 @@
+# Poster 29363
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/29363
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Today, I'll present our work on re-evaluating how unseen class unlabeled data impacts semi -supervised learning models. Traditional semi-supervised learning algorithms, such as DS3L and OpenMatch,
+I'll give an unseen class unlabeled data inevitably degrade model performance. This claim is driven the design of safe semi-supervised learning methods that actively filter out such data. But here's the catch.
+Prior evaluations had a critical flaw. Previous safe semi-supervised learning methods for assessing the impact of unseen classes on semi-supervised learning model performance are flawed, especially previous safe semi -supervised learning methods fix the size of the unlabeled data set and adjust the proportion of unseen classes within the unlabeled data to assess the impact.
+This process contravenes the principle of controlling variables. We utilize structural causal model to model the process. Adjusting the proportion of unseen classes in unlabeled data alters the proportion of seen classes, meaning decreased classification performance of seen classes may not be due to an increase in unseen class samples in the unlabeled data, but rather a decrease in seen class samples.
+Thus, the prior flawed assessment standard that unseen classes and unlabeled data can damage semi-supervised learning model performance may not always hold true. Our insight is removing the spurious correlation between seen class unlabeled data and unseen class unlabeled data.
+This flaw makes the claim that unseen classes are harmful invalid. We require a more equitable evaluation to single out the true impact of unseen classes. To deal with this, we put forward the RESSL evaluation framework.
+Our framework keeps the number of seen class unlabeled samples constant while changing the unseen class ratio. This enables us to isolate the impact of unseen classes. We analyze five aspects, sample quantity, category number, category index, nearness, and label distribution. We also define global and local robustness metrics which include the slope of regression function.
+Global magnitude, worst-case adjacent discrepancy, best-case adjacent discrepancy, and probability. We conducted evaluations on data sets across various modalities, including image, text, and tabular data, to ensure a more comprehensive assessment. Table 1 shows the evaluation on CIFAR -10.
+with 100 labels under inconsistent label spaces. From the perspective of global robustness, SSL algorithms pseudo -label and ICT, as well as the robust SSL algorithms UASD and CAFA are robust to unseen classes. From the perspective of local robustness, FlexMatch and ICT display relatively better performance stability.
+both under worst case and best case scenarios. The figure provides the GM values for various SSL methods on the CIFAR-10 dataset with 100 labels under different factors. According to it, SSL models are most sensitive to the quantity of unseen class samples when dealing with unseen categories, while being relatively robust to changes in the label distribution of unseen classes.
+In summary, semi-supervised learning, robustness to unseen classes is nuanced. We hope this work inspires more rigorous evaluations and adaptive semi-supervised learning algorithms. Thank you, and I'm happy to take any questions.

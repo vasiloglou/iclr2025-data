@@ -1,0 +1,20 @@
+# Poster 29084
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/29084
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Welcome to the summary of our research about GeoLaura, a geometric integration method for parameter -efficient fine-tuning. This is a collaboration between Oak Ridge National Laboratory, GSSI in Italy, the University of Innsbruck, University of Edinburgh, and the Norwegian University of Life Sciences.
+As a recap, Lorenz adapters use two tall and skinny matrices U and V, often also called A and B, and sometimes a small square matrix S to represent an additive correction to a pre -trained weight matrix, which is frozen. The general assumption is that the adapter matrix is low rank and therefore the formulation U as V transpose is memory and compute efficient.
+Laura updates in a gradient descent based manner the matrices U, S and V or in other formulations A times B transposed. However there are challenges and open questions. First, how do we choose the rank of the adapter and do we need a different rank for different adapters of layers? Second, what are optimality conditions? Can we formulate them in the sense of convex optimization?
+Can we formulate on top of that convergence criteria or convergence analysis? Third, how do we choose other hyperparameters, for example the learning rates, and how robust is our lowering adapter to these hyperparameters? And lastly, if U and V, the basis matrices, are not orthogonal, it is hard or computationally expensive to determine what the...
+The actual rank of our lowering factorization is, and USB transpose may be in fact rank deficient, which implies parameter redundancies and therefore memory inefficiencies. To construct a robust and computationally efficient updating scheme, we consider the manifold of rank R matrices and interpret lowering training as an optimization on manifolds.
+The gradient direction may point outside of this manifold. Therefore, the updating scheme needs to involve in a Romanian fashion the projected gradient. Now, if our matrices U and V are orthogonal, then this projection is an orthogonal projection. Therefore, a zero projection implies optimality on the manifold.
+In general law of frameworks, U and V are not orthogonal, therefore a zero projected grading may not mean that we are locally optimal. Therefore, we propose the following update scheme. We first compute the modified gradients of our bases U and V given by K and L.
+Also we update in a standard gradient descent manner the coefficient matrix S. Then to obtain an orthogonal basis we perform a QR decomposition on our augmented basis given by the old basis and the update matrix K1, similar for our co-basis V.
+Then, we assemble the augmented coefficient matrix given by S1 and our updated basis L1 and K1. Lastly, we truncate the augmented now formulation with Tristarank to a new rank of R given by our singular value-based truncation criterion.
+We gain an intuition of the behavior of the scheme by considering the convex regression problem where we try to approximate a target matrix with a low rank matrix W R. We compare full training, meaning training a dense matrix W with Geolora and see that Geolora has a similar convergence behavior as full training.
+Lastly, we see that LoRa and AdaloRa standard low-rank methods take up to 20 times longer to converge if they converge at all.
+In standard benchmarks, for example training a transformer deberta on the GLUE benchmark, we can see that GeoLora compared to literature achieves a higher average score at a much lower parameter count. Furthermore, the ideal parameter count is automatically determined through the augmentation and truncation scheme. In the paper, we show convergence analysis and robustness with respect to hyperparameters.
+and illustrate this in numerous ablation studies. We welcome you to our poster session on Friday the 25th.

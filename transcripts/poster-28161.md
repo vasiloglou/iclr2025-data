@@ -1,0 +1,18 @@
+# Poster 28161
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/28161
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone. Today I would like to present our paper 2 -3 dataset pruning for instance segmentation. Let start from the dataset pruning task. Assume that there is a large-scale dataset. Our goal is to prune this large dataset to a small subset and we expect such small subsets provide a similar training accuracy.
+Existing dataset pruning methods focus on image classification but overlook more complex tasks like instance segmentation. In this paper, we apply dataset pruning on instance segmentation and address three key challenges. Unlike classification, which uses a single one-hot label per image, instance segmentation requires labeling every pixel.
+Why classification images are usually of constant resolution? In stance segmentation, you group objects of variant sizes within one image. Classification data sets typically have balanced category counts, but instance segmentation often faces imbalanced object counts across classes due to these challenges.
+If these standard set pruning methods are not feasible for instance segmentation tasks. In this paper, we adapt standard set pruning for instance segmentation. However, these methods still inherently rely on a time-consuming model training process to identify important samples, even though the goal is to reduce overall training time. To address the problem mentioned above.
+We propose efficient training for the asset pruning pipeline for instant segmentation that does not require training on any data in advance. Our method provides efficient and practical data set pruning framework for instant segmentation, offering improved generalization performance.
+This effective design not only addressed the challenges facing instant segmentation, but also enabled the superpriority of our method in both time efficiency and performance. This is the framework of the proposed method. We introduced discrete complexity scores based on the pixel-level annotation.
+And then, apply scale normalization and intraclass normalization to address the inherent scale variability and class imbalance in instance segmentation task. Shape complexity score is a model-independent metric that uses instance mask shapes to identify challenging samples. By extracting the mask contour, we calculate its perimeter and area.
+And then compute the parameter to error ratio to measure boundary complexity. This shape complexity score shows a scale bias. Smaller instance ones tend to receive higher scores, even if their boundaries are identical. To solve this, we normalize SDS using a circle as a reference. After this normalization, the score is scale invariant.
+depending only on the boundary complexity and not the instance scale. Address class imbalance. We propose the class imbalance score. We normalize each instance score by the total score of all instances in this class across all images. This ensures no class dominance while preserving the influence of smaller classes.
+These tables show steps or methods of performance or based on across all pruning rate settings and calculated sets while also have the shortest running time. Furthermore, the experiments on generalization and stability demonstrates the superior performance of our method. I also conducted experiments on cityscapes and VOC datasets.
+Our method consistently achieves the best results while requiring the shortest running time. Our code has been open sourced. Thank you for your listening.

@@ -1,0 +1,19 @@
+# Poster 29882
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/29882
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hi everyone, I am Xinran Wang. I am from the University of Minnesota. Today I am going to present our work, MAP, Multi-Human Value Alignment Palette. AI systems nowadays are applied to various applications, from content recommendation to virtual assistant. However, there are gaps between pre-trained models and consumer AI. Today we are going to focus on this gap of human value alignment.
+human values like happiness, harmlessness, humors and so on. So this is a graph that showing we are trying to align Lama 2.7b chat model with happiness, harmlessness and humor and you can see the landscapes of these trade-offs actually are different between happiness versus harmlessness and happiness versus humor.
+And maybe let me ask these three challenge questions. The first one, how would I know if there is still room for Pareto improvement and how to approach it? It means that without sacrificing some of the human value levels, how can we change some of the other?
+human value levels? Can we improve those? And how can we improve those? The second challenge is how to set the objective in a way that caters to personalized priorities, that is how to satisfy customized needs. Challenge three is, is there a magical way to account for human value that is better than linear combinations?
+So what our map can do, so we propose this map that can provide navigation to Pareto Frontier. And we can also enable precise control of value improvement. So in this graph, the blue means a pre-alignment, green color means after alignment. And we can actually improve the levels of humor, helpfulness, or harmlessness.
+Now let's look at the map procedure overview. There are three steps. The first one is to specify the so -called value palette, which is the targeted human level that you want to set. Step two is to check feasibility.
+that our map will build from a primal dual approach to say whether the value palette is feasible or not. If infeasible, then we will go back to step one and map can automatically adjust the value palette. Once it's feasible, then we will proceed to step three, go ahead and align the model.
+The MAP problem is to seek a generative distribution that minimizes the KL divergence from the base model subject to the user-defined value palettes. And by defining starting from defining these value palettes, we are actually taking a first-principled approach. And we have theorem to prove that
+The realizable value levels of met problem is the same as the reinforcement learning from human feedback standard problem with any reward model. And we prove that linear combinations of individual reward is good enough. And we are mapping the human value level targets to linear rates of the reward models.
+Once we go to those reward models linear rates, we can go ahead to deploy this alignment where decoding or fine-tuning stage. And what if we have too many human values to align and the GPU memory is not enough to load too many reward models?
+We also prove that a sequentially aligned model using a single value map objectives in a cyclical manner will converge to the same solution as simultaneously optimizing for all values in the map framework. And you can try this map interactive demo. You can set the target levels for humor, helpfulness, happiness, and so on. And then this map will automatically solve for the linear weights lambda.
+And also output the estimated realized value levels after alignment. So scan this QR code and thanks a lot to my awesome co-authors. Without them, this work will not be done. Thank you for listening and welcome to scan the QR code for paper and code.

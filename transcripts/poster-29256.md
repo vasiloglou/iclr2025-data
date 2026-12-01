@@ -1,0 +1,17 @@
+# Poster 29256
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/29256
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone, this is Zulfiq Alam. I'd like to present our paper, Quaternary Universal Adversarial Attack on Graph Neural Network via Graph Orbit Learning, published ICML 2025. Graphs. Graphs connect things. Graphs are very common language for describing things.
+Entities and relations and with interactions between them address such as very common in graph applications scenarios for example social network in transactions networks graph neural networks has very good performance in node classification tasks however GNN has some vulnerabilities to adversarial attacks while minor perturbations can mislead model predictions
+Adversarial attacks are real threat. So adversarial attacks on graphs can modify the graph structure so it can give wrong predictions. So the one possible way of doing this adversarial attack is altering the training data. It's called poisoning attack.
+So what we propose here is poisoning attack. So the novel approach is called COI attack. So where we the inspirations from metaparaphilosophy of topological denialists to undermine the integrity of DNA predictions. So the proposed approach groups nodes according to their positions in the graphs to design a potential attack strategy that enhanced both precision and time efficiency of adversarial interventions. So here's the code.
+a technical strategy so first is identifying extract connected induced sub graph in the large graph then identify known orbits find it utilize the orbit algorithms to compute the orbit counts from the large graph yet and it discover the unique structural pattern that associated with 15 and 18 orbits and this 15 and 18 orbits used to facilitate adding of edges
+So it has two phyllis of the old ones this orbit prox and periphery of orbit there's 15 edge been orbital indicate the topological periphery in the graph while it provides some useful information to identify the distance nodes that in different levels so this peripheral observations is the backbone of cortex so that identify the peripheral orbit and that affect angles and symmetric so confused GM or operations
+Here's example of net attack, the orbit-based node selections in net attack. So we can see even in Cora data sets in at 77% times it attack between 18 orbiters. Even in pole blocks, it attack 97.5% while only 9.4 % orbit node in 15, 18 orbit types.
+This is some attack results of co-attacks in the tables which shows that for budget one, we have experimental for five different data sets and different set of approaches. So its results shows that co-attacks shows very good performance. The figure in the below show is that we even we enhance the attack budget from one to five, still co-attacks gives consistent better results.
+We also run QoITEX under different defense mechanisms and the table shows that QoITEX still showing the consistent performance even under different attacking mechanisms. We also try to figure out why 15 internet or business gives better performance. We using CNN explainer to see how the node connect if the node connected with 15 internet or we thought how the label changes.
+So all Codex papers are available online and our implementations are on the GitHub to check it out. Thank you everyone.

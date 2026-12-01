@@ -1,0 +1,22 @@
+# Poster 30783
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/30783
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hey, my name is Tianqi from Google DeepMind. I'm presenting our recent paper, RRM, Robust Reward Model Training Mitigates Reward Hacking. We first identify a few existing issues with traditional reward model training. Response pairs are always tied to a specific prompt. Thus, the reward model struggles to disentangle prompt-driven preferences from the prompt-independent artifacts such as length, format, markdown, emojis.
+Take the following graph as example. So during the training, the chosen response are always both faces, both has both face. Thus during inference, the reward model may exploit this hacking pattern to just choose the response with the both face, ignoring the prompt. So we formulate this issue from a causal perspective.
+Where in the graph X is the prompt, Y1, Y2 are pair of responses, and S is the prompt dependent signal for the preference label, A is the complex free artifact that only depends on the two responses. Then there is a question whether there is a causal edge from A to C. So we have two hypotheses, H0 and H1.
+So under H0, we have a bunch of conditional independent relationships such as A and C independent conditioning on Y1, Y2, A and C independent conditioning on S. However, in traditional reward model training, those two hypotheses are not always distinguishable. To tackle this issue,
+Following the two relations we've identified under H0, we can augment the dataset with two types. First type is called non-contextures, where we use the winning and losing chosen and rejected responses from other prompts, such that the contextual response is always the chosen one.
+the non -contextual ones are the rejected one. And furthermore, we introduce six more neutral triplets such that if both the responses are non-contextual, we'll force the label to be tight. With that, the artifact existing in the
+In both the responses, sort of balanced during this augmented data set. So we combine this augmented data set with original data to train the robust reward model.
+So our approach is connected to a few existing works, such as audio lens controlled Alpacar eval to lens controlled DPO contrast instructions. So we claim our approach is more general and include all of these approaches as special cases since we can go beyond a single artifact and also we can capture some unobserved artifacts as well.
+So we conduct our experiments in a JAMA 2 9B model. First, we evaluate the two reward models trained from the original reward model training data and our augmented training data. And we found that our RRM has gains on the reward bench.
+Furthermore, we do some alignment. First, we align with the Basel-UN policy and also we align with the DPO, Direct Preference Optimization Approach, to construct a few policy networks and we evaluate the results on the MTBench and AlphaCo Eval 2, we identify overall the performance gains with our approach compared to the traditional reward model training.
+And also we observed that we control the lens much better than the reward model and also kind of close to the state-of-the-art lens-controlled reward model called Odin.
+Furthermore, to understand better on our approach, we investigate the training data of the reward model. So we first identify that the length of the chosen responses are overall longer than the length of the rejected response in the original training data. And after the event -based balance, we found this gap is smaller.
+as shown in the panel B and the panel C. So furthermore, we conduct analysis on the policies aligned by these two reward models, RM and RRM. We found that RRM aligned policy tends to give producers shorter response because we are more robust to this lens hacking during the RLHF training.
+And we even go beyond the lens. In this analysis, we randomly inject certain artifacts, such as, sure, here is a response prefix into responses sampled from the Java 2 9B model. And then we conduct this analysis by controlling the artifact rate.
+And to see how many of the responses has this artifact in the best of end policy, we found that the RRM is more robust to the artifact ingested. That's it. Thank you very much.

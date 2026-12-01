@@ -1,0 +1,18 @@
+# Poster 28834
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/28834
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hi everyone, my name is Satoshi Ishikawa. Today I'll introduce our new paper on Low-Cardinality Optimization in the Inverted Risks. This work explores how we can stabilize low-cardinality optimization in very wide neural networks with new P.
+Under the standard weight initialization scale and learning rate settings, increasing the network phases results in unstable training. In more detail, with a default setting, output layer tends to diverge and common layer independent learning rates cannot avoid vanishing. Resuming peak, training progresses equally in all layers.
+We people essentially show that by adjusting both learning rates and weight initialization scales appropriately, we can achieve a stable training regime. In MUP, all layers are trained equally, which not only stabilizes training, but also ensures that future learning remains effective even as the networks with exposed to infinity.
+In addition, we believe excessive the asthma running rate across phases, and we can reuse the running rate across different model phases. Local running routes offer more biologically plausible approaches. In this work, we explore two major local running routes.
+One is predictive coding networks that train using energy functions, and the other is target propagation where error is propagated through feedback networks. So why we consider mute people local learning? These methods update both network states and weights using local loss functions.
+However, they introduce many hyperparameters and heuristics. MUP simplifies this process by reducing the need for such hyperparameter tuning or heuristics. In predictive coding networks, MUP shows the transition between first -order gradient like those used in SED and second-order gradient like those used in Gaussian auto-methods.
+Depending on the parameterization, when it comes to target propagation, the situation is a bit different. Due to the feedback networks, even the default weight initialization scale can induce a feature learning regime, meaning the network escapes the so -called kernel regime.
+To derive new people-oriented coordinate works, we start with the perturbation expansion with respect to running rates under a one -step influence. This expansion allows us to assess the temporal evolution of activation layer barrier, so we can derive a parameterization such that every pre-activation vector details are updated consistently in the infinite speed limit.
+In addition, when the inference combines, we can even derive analytic solutions with linear networks. Our experiment demonstrates that by using MuP for second-order optimization, predictive coding networks can be trained reliably without relying on various heuristics.
+Furthermore, hyperparameter tuned to a relatively narrow model also successfully transfers to wider models, ensuring robust performance. To summarize, we've developed a stable parameterization for local learning methods that is stable even in the infinite width limit. With MP, hyperparameters tuned on smaller models can be reused on larger ones.
+By stepping the steam from feature ranking, in periodic coordinate works, we find a parameterization dependent switch between first-order and second -order gradients, and in target propagation, we find the disappearance of the kernel regime due to the feedback network. Thank you for listening.

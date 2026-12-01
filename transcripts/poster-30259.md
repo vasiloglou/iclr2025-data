@@ -1,0 +1,20 @@
+# Poster 30259
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/30259
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone! My name is Slava and today I will present our paper Geometry Image Diffusion. 3D generation today is often slow, complex, data-hungry. But does it really have to be? Most current methods fall into two groups. First, optimization-based methods using score distillation.
+They don't require training data, which is a big advantage since such data is scarce, however they are impractically slow and often produce artifacts such as multi-view inconsistencies. Second, fit-for-purpose methods, which are much faster and often produce higher quality results, but they rely on a complex architectures and a large 3D data sets, making them difficult to train.
+Another problem is a representation. Most methods use neural fields, but what we ultimately want are 3D meshes. To extract them, typically, surface extraction algorithms like marching cubes are used, which introduce artifacts such as staircase effect or even worse.
+Regions of the mesh or parts of the mesh that are close in 3D space can get fused together making the resulting model difficult to edit or animate. Appearance modelling is another challenge.
+Many methods use vertex colors resulting in blurry textures, and none of them can generate UV maps. Instead, they rely on automatic UV unwrapping with tools such as Xatlas, which is often suboptimal. Also, shadows and lighting are usually baked into the textures, making the generated objects hard to reuse in different environments.
+We propose to use geometry images as the primary 3D representation. A geometry image encodes its 3D surface in UV space. It looks like a texture, but instead of color, each pixel stores 3D coordinates. This representation offers several key advantages.
+It models the surface directly, so we don't need marching cubes anymore. It's compatible with 3D architectures, such as stable diffusion or flux. It allows us to model geometry, texture and UV maps jointly. We created 100,000 samples.
+From observers this subset contains high quality UV maps created by artists. Each sample includes a geometry image created from UV map, an albedo texture in UV space and a caption from CAP3D. While this data set is relatively small, so we rely on foundation model prior.
+To use this prior efficiently, we use technique called collaborative control. Take two copies of a foundation model, in our case Stable Diffusion 2.1. One copy is frozen and generates albedo textures. The second copy is trainable and generates geometry images. The two branches are interconnected in a control net like manner, allowing them to influence each other.
+This enables geometry branch to tap into rich prior of stable diffusion, improving generation quality and generalization. Resulting architecture is simple, lightweight, and runs nearly as fast as the base model, about 10 seconds per sample. And here are the results.
+Our method models geometry, UV maps and textures jointly. The textures are already in UV space and we could see that they are crisp with sharp details. Our method handles changing cases such as non-manifold geometry, sharp edges or open surfaces and another important feature that generated objects are separable.
+into meaningful parts. This makes it easy to isolate or modify specific parts of an object or even assemble new objects from parts of different ones. Finally, our method generates albedo textures.
+There are no baked-in shadows or lighting artifacts. This makes the objects easy to re-light from any direction or reuse in different scenes or environments. We compared our method against current state-of-the-art approaches and it performs on par with them while being fast, simple and offering new capabilities. That's it. Thank you for your attention.

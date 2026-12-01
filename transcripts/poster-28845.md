@@ -1,0 +1,19 @@
+# Poster 28845
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/28845
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hi, my name is Kenneth and I will be presenting our latest ICLR paper Robust PyFu. 3D human digitalization is a problem of reconstructing or generating a 3D model, for example a mesh, of a human subject from inputs such as a single image of that human subject. In this field, existing methods like
+SEDF, Icon, ICOND, and Py4HD have demonstrated great effectiveness in resolving the problem. However, these methods face several difficulties when given input images that have incomplete observations, i.e. missing pixels of the human subject's full body.
+Our work formally addresses this problem. To this end, we introduce Robust PiFull, a piece-aligned implicit model that capitalizes on large-scale pre-trained latent diffusion models to circumvent wide-region occlusion problems, including incomplete observation that may or may not occur in an input image.
+We classify exclusion in an input image into external and internal exclusions. We define external exclusions as exclusions that arises due to external factors unrelated to the picture human subject. Examples include an object excluding the human subject or another human excluding the human subject that we are interested in.
+also called interperson occlusion. On the other hand, we define internal occlusions as occlusions that caused by factors that can be controlled by the human subject. Examples include self occlusion, the human subject uses his or her limbs to cover a part of his or her body.
+or occlusions that is caused by the human subject not directly facing the camera i .e. a non-frontal body pose. Firstly, to address external occlusions, our robust pipeline introduces a pre-trained latent diffusion model that is controlled to disentangle human subject from a given input image.
+This distribution model isolates the person of interest from any irrelevant objects or other humans, thereby resolving external occlusions. This distribution model is the first contribution of Robust PyFoo.
+Secondly, to tackle internal occlusions, we proposed another pretrained latent diffusion model that is controlled to predict multi-layer normal maps at different camera angles. Regardless of whether the human subject tried to self-osculate or face away from the camera, these multi-layer normal maps will show the full geometry of the human subject's body. This is the second contribution of Robust Pyfoo.
+Thirdly, in order to incorporate such multi-layered normal maps into pixel-aligned basic model, we introduce our layered normal pixel-aligned basic model. Layered normal pixel-aligned basic model uses two different mechanisms to incorporate the multi-layered normal maps and serves to improve the structure accuracy of the generated coded human meshes.
+We compared and evaluated our model with the existing SOTA methods qualitatively. This figure shows how our model performs with regards to external occlusions. And the other methods are the results from the other methods are also shown in this diagram. This figure, figure 2, shows how our model and the existing SOTA methods would react to internal occlusions.
+And this figure shows more examples with both external and internal occlusions. As shown in all the figures, our models able to address external and internal occlusions better than the existing methods. We also evaluated our models quantitatively and the results is shown here. Our models able to outperform the SOTA methods in all matrices in all three data sets.
+And this is the end of the presentation. Thank you.

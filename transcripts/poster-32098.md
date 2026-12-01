@@ -1,0 +1,19 @@
+# Poster 32098
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/32098
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello, I'm Hyungsuk Kim from Seoul National University. Let me introduce our paper concretizer. With the rise of the AI era, the big data industry is expanding faster than ever. Alongside this growth, concerns about privacy leaks have become increasingly serious. In response, many governments are now introducing regulations to protect personal data.
+Most existing research on data privacy has focused on 2D image. However, we believe that 3D point cloud data also deserves attention. Point cloud represents the spacious structure using a set of 3D points. This type of data can expose sensitive information such as person's appearance or surrounding context.
+In this work, we investigate 3D point cloud data in the context of privacy risk. Our scenario is inversion attack for 3D point cloud data. Inversion attack refers to the process of restoring the original input from extracted feature. This type of threat is particularly relevant in autonomous driving.
+where feature-level data is often shared to enable cooperation. Especially, we target voxel-based feature extractor which is widely used due to its computational efficiency. We first applied a conventional method from the 2D image domain and observed several critical issues.
+First, the restoration lizard contained significantly more points than the original, and many of these points were densely clustered. Second, this phenomenon became more pronounced as the feature extractor became deeper. We identified the sparse nature of point cloud as a key factor behind this issue.
+During voxelization, many empty voxels are filled with zero padding. Therefore, conventional inversion model misinterpret these zero-padded voxels not as empty but as containing point located at the origin. This results in the generation of unnecessary points and clustering near the origin. Additionally, as data pass through the feature extractor,
+How does a free operation cause non -empty voxels to spread into surrounding empty ones? This problem, the reason to be restored, amplifies the harmful effects of zero-padding in the final output. To tackle these issues, we propose concretizer which consists of two key components: first,
+Voxel occupancy classification. PUC performs binary classification to determine whether each voxel is occupied or empty. This resolves the semantic ambiguity introduced by zero padding. Second, dispersion controlled supervision. PCS decomposes the feature extractor into multiple blocks and assigns an inversion block to each one.
+This enables progressive restoration and helps prevent the spread of features into irrelevant regions. Together, VOC and DCAS allow concretizer to achieve more accurate restoration from voxel-based feature. We evaluated concretizer using open source autonomous driving data set.
+For comparison, we considered two baseline methods, one based on a conventional regression approach and the other using a generative model. As shown in the figure, ContraVisor produces significantly more conflict restoration. It clearly outperforms both baselines by preserving fine structure details that are often lost in other methods.
+To summarize, Concretizer is the first inversion attack model specifically designed for 3D point cloud data. Despite its simple design, it effectively addresses key limitations found in prior approach. More details and comprehensive evaluation results can be found in our paper. We'll be presenting this work during the poster session on April 24th in the afternoon.
+If you have any questions or would like to discuss further, please feel free to reach out to us. Thank you.

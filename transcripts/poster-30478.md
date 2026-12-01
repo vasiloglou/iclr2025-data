@@ -1,0 +1,19 @@
+# Poster 30478
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/30478
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello, I am Sangyok Jung from Neighbor AI Lab, and I am going to talk about my recent paper, Probabilistic Language Image Pre-Training. Matching image and text is inherently many-to-many. Even though we have a matched image text pair, we definitely have other possible matching items. Namely, a text caption potentially matches to multiple images.
+and an image can be described by multiple captions at the same time. Then how deterministic space oversimplifies multiplicity? A deterministic space such as clip or sigmoid maps an input to a specific vector coordinate. Even if an input can be mapped to multiple instances, it will be mapped to a specific coordinate.
+For example, here we can see that the caption a person is walking is actually aligned to both red and purple dots, but it should be mapped to a specific place because this is deterministic. As a solution, we propose to use a probabilistic space which has additional information axis and uncertainty.
+If an input can be matched to multiple instances, it will have a larger uncertainty value or variance. Using a problem space, we can easily capture input uncertainty by this variance.
+So this is the summarization of our contribution. ProLip is the first probabilistic by vision language model pre-trained on a billion scale image text data set using only probabilistic objective. And we show that ProLip shows a strong zero shot classification even compared to Clip or SigLip.
+We have two issues of the previous probabilistic vision language models. First is efficient uncertainty architecture, better optimization objective in terms of probabilistic objective function, and finally reinforces desired behavior by additional inclusion loss.
+So this is the standard language image pre-training such as Clip or Signet. We minimize the matching loss between images and text using contrastive loss. So here we propose an efficient uncertainty architecture by employing uncertainty token. This is very efficient, especially compared to the previous approaches using multi-head or external modules for uncertainty estimation.
+This figure shows the overview. We use two main objectives. One is a probabilistic version of contrastive loss and the other is inclusion loss. This novel inclusion loss imposes two inclusive relationship. First one is text include images and second is mask input includes the original input.
+Corelipses comparable or even better zero-shot performance compared to deterministic methods such as clip or cigarette. Corelip is the first probabilistic vision language model trained on billion-scale image -text pairs and shows almost 80 % image and zero-shot accuracy. This is the example of certain and uncertain samples.
+For text, more uncertain samples are very short and general captions such as screenshot. The most certain ones are very specific captions such as address. Similarly, certain images contain many objects, complex scenes, but uncertain images only have single object and single background, simple background.
+We also observed that text include images and short text are more uncertain than long robots. We also showed that the purpose embedding has an advantage in terms of embedding traversal. It captures the inherent hierarchical structure of embeddings very well. More interesting examples and experiments are in our paper.
+These are the references and the textbooks related to this purpose embedding and you can find more resources in these links like GitHub or hugging this.

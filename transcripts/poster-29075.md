@@ -1,0 +1,19 @@
+# Poster 29075
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/29075
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+In this video, we give a brief introduction of our paper Adaptive Divide and Conquer Gaussian Splitting for Compact and Efficient Weak Construction of Dynamic Scene.
+Nano view synthesis and VSS are crucial tasks in computer vision and graphics, with significant applications in fields such as augmented reality AR, virtual reality VR, and content creation. In everyday life, dynamic scenes often dominate, and to provide users with a more immersive visual experience, it is essential to achieve accurate reconstruction of dynamic scenes.
+The main challenges in dynamic scene reconstruction are high storage requirements, long training times, and the need to reconstruct the entire scene dynamically, which often leads to blurring issues. DinaRF and HyperNeRF introduce the concept of mapping deformation fields to a canonical space, a widely adopted practice in NeRF -based methods.
+On the other hand, for Gaussian and deformable g s propose mapping the canonical space to deformation fields. In contrast, we suggest partitioning the points in the canonical space into dynamic and static ones, and only mapping the dynamic points to the deformation space, thereby enabling dynamics in reconstruction.
+In this paper we propose Swift3d, a divide and conquer 3d Gaussian splatting method that can handle static and dynamic primitives separately, achieving a good trade off between rendering quality and efficiency, motivated by the fact that most of the scene is the static primitive and does not require additional dynamic properties. Concretely, we focus on modeling dynamic transformations only for the dynamic.
+make primitives which benefits both efficiency and quality.
+We first employ a learnable decomposition strategy to separate the primitives, which relies on an additional parameter to classify primitives as static or dynamic. For the dynamic primitives, we employ a compact multi resolution c d hash mapper to transform these primitives from canonical space into deformation space at each time stamp, and then makes the static and dynamic primitives to produce a set of time varying deformation fields.
+With the final output, this divide and conquer method facilitates sufficient training and reduces storage. First we precompute the temporal variance for each pixel from every viewpoint. Based on this variance, we classify pixels as either static or dynamic. This allows us to obtain a r d dynamic static mask for each viewpoint.
+We introduce a dynamic value d for each Gaussian point, perform alpha blending on d, and supervise the process using the rd dynamic static mask. This allows us to optimize the dynamic value property of each Gaussian point. The degree of motion of the Gaussian point is proportional to the dynamic value, enabling the classification of Gaussian points into dynamic and static categories.
+Moreover, our method remains effective even in the presence of occlusions. We present a set of subjective comparison experiments conducted on the current mainstream data set, n d v. The quantitative results shown in these tables indicates that our model achieves the new state of the art performance in both rendering quality and efficiency.
+Compared to other methods that require several hours of training time, our approach completes the training in just twenty minutes. At the same rendering quality, our method takes only one tenth of the time required by others. Here we present experiments where we control the dynamic value d for rendering. It can be observed that the dynamic value d accurately represents the degree of motion of each Gaussian point.
+That's all. Thanks for listening.

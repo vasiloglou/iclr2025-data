@@ -1,0 +1,17 @@
+# Poster 30697
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/30697
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone, I'm Yitong Chen from ETH Zurich. Today I'm going to present our paper, Sparseformer, Point Transformer for Robust 3D Gaussian Splitting. Novelview synthesis is a fundamental computer vision task and has important applications in various areas, particularly virtual reality. Recent years have seen huge progress in neural rendering techniques.
+particularly 3D Gaussian, which achieves impressive results when the test fields are in the distribution of input fields. However, the performance of 3D Gaussian splatting can degrade significantly when the test fields fall out of the distribution of input fields.
+For example, here if we deviate the task views from the input views, which capture the object from a range of low elevations, and try to render the same object from a top-down view, we can see that 3D Gaussian will exhibit visible artifacts in the top-down views. So our method aims to address the 3D Gaussian rendering artifacts in out-of-distribution views.
+Our method named SLAPformer. It's a feedforward neural network and takes an initial stress as input and outputs a refined stress. The refined stress can be rendered under out-of-distribution views to provide high-quality renderings. And SLAPformer consists of a 3D point-transformed -based encoder.
+which extracts high-dimensional features from the input sets, and an MLP-based feature decoder, which predicts residuals added into the input attributes. To train this deep neural network, we first collect 50,000 3D meshes from ShapeNet and Optimers datasets.
+And then we use blender to render the 3D meshes into low elevation views for input views and high elevation views for out of distribution views. And after obtaining the large scale pairs of input and test views, we first use the input views to train initial splats and feed these initial splats into splat former to obtain the refined splats. Next, we render the refined splats.
+under novel views, and compare the rendering with the ground truth views with the ground truth images. Finally, the splayformer is trained under the 2D supervision, the 2D photometric error between the rendering images and the ground truth images. Splayformer outperforms various baselines including 2D and 3D Gaussian, particularly in out-of-distribution views.
+It also performs methods that are particularly designed for sparse view setups, such as Laura, and the Okay. improvement can generalize to various object categories, including those in Google scanned objects dataset, which is unseen during the training of splatformers. And moreover, we significantly outperform 2D diffusion-based methods, such as Ashonet.
+Especially in terms of the reconstruction accuracy, because the baseline here suffers from hallucination error. As a platformer, although it's trained only on synthetic dataset, it has some potential in zero-shot improving out-of-distribution views in real-world captures.
+And the current platform only focuses on object-centric scenes and the target capture setup. In the future, we wish to tackle out-of-distribution views in more complex scenes and diverse capture setup. Thanks for your watching.

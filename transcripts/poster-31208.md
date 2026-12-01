@@ -1,0 +1,17 @@
+# Poster 31208
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/31208
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+This is the recording for test time adaptation for combating missing modalities in egocentric videos. Imagine you are given a multimodal transformer which was trained using video and audio pairs and for some reason at test time the audio is missing. Most likely this model is going to fail to predict the right class at test time because it would be experiencing the main shift.
+The source of missing modality in egocentric videos which are usually recorded using wearable devices are due to privacy and cost. For example, in egocentric data set most modalities don't cover the whole data set.
+Furthermore, in Ingo XF4D, the researchers introduced energy-efficient multi-model recognition benchmark, where the task is to encourage the model to predict using cheaper modalities such as audio and IMU and only use expensive modalities such as video when necessary. Prior approaches to handle missing modalities are usually training time adaptations. For example, in this work, the researchers trained task-specific task embedding.
+By changing the attention mask. Other methods are training special modality tokens at train time and pass those representation at test time to represent the missing modality.
+But most of these methods are training time approaches, so we ask, can we develop methods to address missing modalities at test time without imposing the training requirements? In other words, we're trying to cast missing modality problem as a test time adaptation challenge. Specifically, we consider the case of online test adaptation where we assume that the data arrives in a stream. So, for example, in this case
+The stream reveals the batch with the corresponding modality. We generate the prediction for that batch and we adapt the model and update the parameters using this batch. Using this approach with our method, we were able to significantly improve the baseline performance.
+Our solution, dubbed as Middle, is composed of two losses. First, the mutual information loss, which makes sure that the prediction is invariant to the modality source. Second component is a distillation loss, which makes sure that the model retains high performance in predicting data with complete modality. We compare our method with three state-of-the-art TTE methods and we demonstrate that Middle outperforms the existing TTE approaches.
+When applied for missing modality problem. We also considered the cases of long -term adaptation where we assume that the stream is very long so the model has enough and a lot of unlabeled samples to adapt. We also considered the case of out of the main warm-up where we assume access to a lot of unlabeled data before deployment.
+In both scenarios, we can see how middle outperforms the baseline performance. We also demonstrate how middle performance can still generalizes when we change the source of missing modality for the dataset. We also show how middle generalizes when we change the pre-training and architecture.
+Using Meadle we were able to predict the right class even when the modalities are missing at this time. Please check more details in our paper and thank you.

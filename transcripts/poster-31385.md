@@ -1,0 +1,20 @@
+# Poster 31385
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/31385
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Number one, today we present the breakpoint teaching for mental learner. Our research framework comes from the X-learning. In X-learning, there are situations in which unlabeled data is abundant but manual labeling is expensive. In such scenery, the learner tries to pick up the most useful or representative data from the unlabeled data pool. The goal is try to update the current learning model as fast as possible.
+Circle A acts learning try to pass a pre-specified hypothesis class and try to find the one desired output. In this process, the circle guides observe the learning error and the complexity bounds and try to get some analysis and safety guarantees. This provides a...
+An example of HARP's learning, it is a typical example of excellent learning. In this process, the learner is required to pick up samples from the current region and try to update the initial hypothesis to the optimal hypothesis. Giving the example, it is clear to see some more.
+Problems. The pervasive results usually are infeasible with the convergence of the incremental updates, and that means the edge star is not easily to obtain from the updates. Our idea is introduce a blackboard teacher who can provide guidance for learners. It is exciting.
+To predefined a black box hypothesis IPT, here IPT is an acceptable approximation for the optimal hypothesis IP star, with IPT an excellent can easily replace the infeasible IP star and select those unlabeled data which can maximize the displacements. Here we call SIPs are active learning into mental learning, and the mental learning consists of two parts, how to teach and how to learn.
+It's an automation figure of our server framework. Compared to the hypothesis updates, the teacher gives teaching feedback and the counter hypothesis updates from the last time based on the feedback function. The feedback function provides a measure for the counter hypothesis to the teacher hypothesis.
+In this way, the learner has a supervision and a positive directions for the updates. Under this framework, we revise or update the typical spherical active learning frameworks. Usually, the active learning try to update the hypothesis by this equation. Here, the learner compares the hypothesis support.
+From the last time and compared to the current time, we give some learning guarantees. We want to ensure that our algorithm can have better convergence on the label, complex and error cost. We give our assumption. This is a formal assumption for our idea. Here the...
+Fischer hypothesis I_T has an accessible approximation to the Fischer hypothesis I_STAR and is defined by the epsilon. Our idea is to try to use the feedback function I_T to replace the hypothesis I_T in equation. Here we construct the feedback function. We use the feedback function to replace the typical excellent equation.
+Relax. Here we use AppChain to replace this function. In this equation, our updates has a supervision from the teacher supervision. This ensures the hypothesis updates has a better direction. We also have some pointing space or pointing space is faster than the...
+like a typical one. Also we ensure the routine's teacher can be used only kids in the cognitive hypothesis pool. We also have learning guidance for the label and the compensating and the error cost.
+If bikes are teaching something, we can see that if the teacher hypothesis is loosely approximated to the optimal hypothesis, we will update the teacher hypothesis. This ensures that our assumption is mode-free. When we update the teacher hypothesis, it is poor approximation or loosely approximation to the optimal teacher.
+Okay, if you have more interests, you can read the RCGM drops and have a better understanding of our teaching framework. Thank you very much.

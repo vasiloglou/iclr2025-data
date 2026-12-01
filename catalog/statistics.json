@@ -1,0 +1,52 @@
+{
+  "corpus_version": {
+    "corpus_records_sha256": "6284499dcfcfbea889d8dcfb7447b30f58afa2a448eca7c39409da46bb00b5f9",
+    "label": "iclr2025-corpus-6284499dcfcf"
+  },
+  "papers": {
+    "by_track": {
+      "main": 3703,
+      "workshop": 2108
+    },
+    "total": 5811
+  },
+  "previous_corpus": {
+    "adapter": "openreview_acquisition_json",
+    "label": "iclr2025-existing-corpus",
+    "papers_total": 3703,
+    "source": "storage/acquisition/v15_openreview_papers.json"
+  },
+  "talks": {
+    "admitted": 751,
+    "by_kind": {
+      "oral": {
+        "admitted": 46,
+        "display": "Oral",
+        "excluded": 0,
+        "listed": 46
+      },
+      "poster": {
+        "admitted": 664,
+        "display": "Poster",
+        "excluded": 1,
+        "listed": 665
+      },
+      "town-hall": {
+        "admitted": 1,
+        "display": "Town hall",
+        "excluded": 0,
+        "listed": 1
+      },
+      "workshop": {
+        "admitted": 40,
+        "display": "Workshop",
+        "excluded": 0,
+        "listed": 40
+      }
+    },
+    "excluded": {
+      "empty_transcript": 1
+    },
+    "listed": 752
+  }
+}

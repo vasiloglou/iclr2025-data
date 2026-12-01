@@ -1,0 +1,23 @@
+# Poster 28077
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/28077
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello ladies and gentlemen, I am Yan Zhenchen from the University of Science and Technology of China. Today I will introduce my research findings together with Qiyu from my organization titled Classics but Everlasting. Traditional gradient-based algorithms converges fast even in time-varying multiplayer games. Contents Introduction
+First, I will introduce the background and related works of the research. In recent years, learning in time-varying multiplayer games converging to monotone games is widely discussed. Monotone games include a wide range of important games, so a vast literature has been produced recently. Last iterate behaviors of well -known algorithms including EG method and OG method.
+At this cost. Last iterative convergence performance is a challenging but hot topic. Convergence rate of each algorithm in general monotone time invariance games has been proven to be O1 over the square root of T in unconstrained settings and general settings.
+A recent result in Great ATL 2021 shows a linear convergence rate. So most of that assume time invariant games. Nevertheless, time invariant games are unrealistic, so that time variant games have gained popularity since several years ago. Two-Chilean ETAL 2023, Fung ETAL 2023 and Zhang ETAL 2022.
+At the first known successful attempts to solve problems about last iterate convergence in time varying games, however, dual channel ETAO 2023 requires unnatural decreasing step size and does not provide a convergence rate.
+Besides, last year's convergence in two-player zero-sum bilinear games in the unconstrained case is too special compared with general problems. Fully GAL 2023 does not require decreasing step sizes but still require unconstrained set of actions.
+Hence, the last iterates convergence behaviors of time-varying games are still far more fully understood and no satisfactory results exist, except in unconstrained two -player bilinear games. Hence, we discuss the question, will learning algorithms such as EG or OG exhibit a last iterates convergence rate in not necessarily two-player time-varying games with a constant step size?
+First, we give a frank assumption of existence of the Nash equilibrium. Our contributions are shown here. Preliminaries.
+First we introduce the important basic knowledge on the EG and OG algorithms. To begin with, we introduce learning algorithms in games. The extrapolating and optimistic gradient algorithms are illustrated in figure 1. Both algorithms have a history longer than 40 years to show their relationship with former results.
+We introduce the concept of gap functions, which are common measures of the proximity of actions to Nash equilibrium of games. It is defined here. However, gap functions are far from monotone even in time invariant monotone games.
+So that we adopt the tangent residual as the measure of the proximity to the Nash equilibrium. Since it is always related to monotone non-increasing function for time-invariant monotone games, the tangent residual in our settings is defined here.
+So, due to the cost function being time varying in our settings, the tangent residual and its relative function are only not increasing much with time instead of monotone non-increasing functions of time. The details of those functions are discussed in sections 3 and 4.
+For the purpose of our paper, we introduce three assumptions to make the solution bounded to deal with the complexity caused by time-varying traffic rates. Those data under assumption for the iterations are naturally bounded. Results on e.g. In this section, we prove that e.g. convergence rate is slightly slower than O1 over the square root of T under BAP assumptions.
+Our steps of analyzing EG are shown here. Results on OG. The method of analyzing the last iterate convergence rate of OG is similar to EG. In this section, we proved that its convergence rate is slightly slower than O1 over the square root of T under BAP assumptions. Our steps of analyzing OG are shown here.
+Experiments. Here are the examples. Here are the results. Conclusions. Our conclusion is that vast iterated convergence rates of EGA and OGE algorithms are similar to tight convergence rates of related time invariant games.
+Future research directions include improving convergence rates in bilinear cases and utilizing periodic games or stochastic games. Thanks.

@@ -1,0 +1,20 @@
+# Poster 28046
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/28046
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone, thank you for listening my speech. My name is Jia Chunli. And I am pleased to present our work on MIRs, evaluating and explaining inductive reasoning process in language models. Inductive reasoning being a key factor that impacts model generation has gained significant attention.
+In recent years, our research focuses on evaluating and analyzing this ability in large language models, as shown in the slide. Inductive reasoning typically consists of two steps, raw induction and example inference. Although previous studies have made some progress, they still face two main issues in recent work.
+Delta has had both comprehensive evaluation and flexible data generation methods. The goal of this work is to address these issues and further analyze the model inductive reasoning patterns. We began by explaining how the evaluation data in our work is constructed. As you can see in the slide, the whole process can be divided into four
+mass stage-including rule generation, path generation, data filtering and problem generation. The first stage of our process is rule generation, where we create a rule library using five different wavelet transformation methods. Next, we use specific numbers to apply these wavelet transformations as shown in the figure.
+After that, we filter the data using heuristic rules. Finally, we incorporate these rules and facts into four different task formats, including NIST transformation, real-world problems, code generation, and string transformation.
+The figure provides the corresponding examples. As an example, in real-world problem settings, we generate observed examples of item numbers before and after transactions, based on one rule. The model is then expected to induce the underlying rule and predict the outcome of new transactions.
+Additionally, we also design both row induction and example inference tasks to comprehensively evaluate the model's inductive reasoning abilities. After constructing the dataset, we first test the performance of different language models on it and demonstrate the results in the table. We find that current language models
+Struggle with our tasks, especially GPT-4O achieves only 0.16 and 0.17 accuracy on real-world problems. Besides, compared to rule induction models perform better when making inferences on new examples, unlike humans who rely on rule induction for inductive reasoning.
+Models seem to use other reasoning patterns to conduct the inductive reasoning process. We further analyze the model's reasoning patterns and demonstrate that large language models are poor rule -based reasoners. Combined corrected root induction, the model requires favor observed examples to make inference on new ones. This suggests that
+During inductive reasoning, the model skips some rule induction steps. If the model does not rely on rule induction for reasoning on new examples, what is its main reasoning pattern? We find that the model's performance in example inference is related to the structural similarity between the observed facts and test facts.
+That means that the model tends to use the seminary based reasoning when conduct the real-world process. To further prove our opinions, we also evaluate real-world performance based on the vector distance between observed facts and test facts. We demonstrate that the model acts as a neighbor -based reasoner.
+as shown in our figure, but with the distance between observed facts and test facts increase, the model's reasoning accuracy gradually decrease. At the end of the experiments, we tested the scope of this label-based reasoning pattern, and find that it causes the model to only makes correct inference on a limited range of new examples.
+That concludes my presentation. Thank you all for your time and attention.

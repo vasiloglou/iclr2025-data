@@ -1,0 +1,18 @@
+# Poster 29751
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/29751
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hi, I am presenting our work, Atom explores the unfinity geometry of loss landscape via coordinate-wise adaptivity. We asked an important question, why does Atom outperform SGD in practice despite having similar theoretical guarantees? Previous studies suggest that Atom's advantage comes from its adaptive step size, but we believe adaptivity alone is not enough.
+We also later that unadaptive variants of SGD, such as AdamSGD, cannot match Adam's performance. Therefore, instead of comparing Adam directly with standard SGD, we compare it with AdamSGD to isolate what makes Adam special. Here are the definitions of the two algorithms. Adam uses coordinate-wise gradient square as the preconditioner, while AdamSGD uses the average from all coordinates.
+So one difference between these two algorithms is that entropy is rotation invariant, while atom is not. Here we define rotation invariance as a property of optimizers rather than loss functions. An optimizer is rotation invariant if rotation the initialization simply rotates its optimization trajectory correspondingly.
+Here is a simple illustration. After rotating the lost landscape, the trajectory of SJD also rotates correspondently, while Adam's trajectory changes significantly. Then a natural question is that, will Adam perform equally well on a rotated loss?
+Our experiments on a GPT-2 model show that atoms perform significantly worse after rotation, even underperforming LSGD. This indicates that rotation affects atoms' performance substantially. However, previous theoretical analysis failed to explain this sensitivity because they rely on L2 norm smoothness assumption.
+Which means unchanged and the rotation L2 norm smoothness may work well for SGD or add SGD but we argue it is not appropriate for analyzing atom. To address this gap we propose a novel smoothness assumption based on L -infinity norm.
+Inspired by the connection between atom and a sine GD, we believe our infinitesimal smoothness can better capture atoms' adaptive behavior and its sensitivity to rotations. Under a unified theoretical framework, we derive new convergence results for both atom and a sine GD.
+They showed the same dependence on the number of steps t, but differ in their sensitivity to smoothness metrics. When the noise term is small, the main difference between Adam and LSGD lies in the smoothness measure.
+Then one potential reason for atoms advantage is that atoms can exploit coordinate-wise L-infinite norm smoothness, which is typically smaller than global L2 norm smoothness, leading to its fast convergence. Rotating the loss function will break this structure and cause atoms to slow down. We empirically confirm this conjecture by measuring smoothness.
+In the GPT -2 checkpoints, Atom has the smallest smoothness metric while rotated Atom has the largest smoothness metric. This comparison matches the optimization speed in real training. To summarize, we showed that Atom's empirical advantage cannot be explained by rotation -invariant smoothness assumptions alone.
+We introduce a new Al-GaN -based synthesized assumption that is more suitable for atom. Then we prove convergence results under this assumption which can help understand atom's advantage better. Our proposed smoothness metric strongly correlates with atom's practical optimization speed.

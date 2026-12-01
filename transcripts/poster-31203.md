@@ -1,0 +1,19 @@
+# Poster 31203
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/31203
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+Hello everyone, my name is Xu Shenxi. I'm from Renmin University of China. Today I am going to introduce the work bridging just and gap for mathematical optimization in recommendation and this work is also collaborated with the National University of Singapore and the Chinese Academy of Science. So the first thing is motivation.
+So firstly I will going to introduce the recommendation of generalization objectives. So firstly it is a classical entropy loss. So say you are in the label and we want to predict the same height and that is a record score. But according to the fairness requirement here we want to
+And another constraint that is we want to make sure the loss of the worst of group G should be less or smaller than M. And this means to maximize fairness and to ensure that no group performs exceptionally poor and we can see there is a long tail effect.
+And we want to increase the performance of the tail groups, but not to make the popular item or popular groups more popular. And here we want to make sure that our fair make everyone group be fair of performance.
+But here we can see that when we optimize such objectives and actually we will have the limited computational resources, right? So here we want to adapt the batch training, we want to generate the mini batch and train the model. But here is the question is can such constrained optimization problem be unbiased when using the batch training and the answer is no, it is not.
+they use bias. The mini-batch training, the constraint will introduce another bias during the training. And we theoretically found that the constraint will actually make the objective become non-linear additivity, it actually will break the independence of different samples.
+So here, we just equivalent to write the L here. The function can be utilized as such function, and this function, as we can see, when T is not equal to zero, and it is nonlinear, and it will introduce the bias and it will also call it the jason gap when utilized the battery training, and it will prevent the model to converge to the global point.
+Okay, so here we just to show there are two key factors for influence such as the JSON gap. Another one is the batch size, another is group size. So smaller batch size will introduce more larger JSON gap and when we increase the group size it will also introduce a larger JSON gap.
+And the next is our methods. So here we want to propose a method to mitigate such a bias during training. And here we'll introduce the reverse method. The reverse, the weights will be updated for each batch and utilizing the dual mirror gradient descent to decide the optimal weight to avoid such bias. And here is the overall workflow of our model setup.
+So here we, the formal part we just simply fact efficiently to compute the weight, and when we compute the weight we simply reduce the weight to reduce different loss, probably example and aggregate them, and the next batch we will utilize the gradient descent to update another batch utilizing the previous or formal batch results.
+And here we are theoretically confirmed that we can actually bond the JSON get and we can make the JSON bond be more smaller and convert it to very fast speeds. And the next is inference.
+And here we can see that our model can outperform other baselines in terms of accuracy and fairness in all backbones. So if you want to try, you can submit a paper under the curves. And if you want to learn more about the algorithm details and the experiment details, you can also see the paper. Yeah, and that's all.

@@ -1,0 +1,13 @@
+# Poster 30204
+
+- Kind: Poster
+- Talk page and recording: https://iclr.cc/virtual/2025/poster/30204
+
+> Transcript of the talk's recording (session_asr), made by speech recognition or taken from the host's captions. It may contain errors. The words are the speakers'; listen to the recording on the talk's page before quoting it.
+
+We present Gaussian Head and Shoulders, high-fidelity neural upper-body avatars with anchor Gaussian guided texture warping. Given a monocular video featuring the head and shoulder of a subject, our method reconstructs a set of regular Gaussians for the head region, and a set of sparse anchor Gaussians which guide the texture warping of the body textures. By combining those components together, we can learn an animatable upper-body avatar with high-fidelity details using much less number of Gaussians.
+Although body texture driven by the anchor Gaussians allow us to learn extremely sharp details for the close-up body, with much better robustness compared to existing methods and pure Gaussian splatting implementation. Here we show additional comparison with pure Gaussian splatting implementation. It can be clearly seen that the pure Gaussians fail to model the intricate clothes textures and can produce blurred or incorrect appearance. Our method provides a much better reconstruction in comparison.
+Our method works by training a set of head Gaussians and anchor Gaussians in canonical space. We use FLAME to transform Gaussians to each pose via linear blending skinning. The Gaussians are then rasterized to the image plane. The anchor Gaussians are initialized with a set of fixed correspondences to their target pixel coordinates in the texture space. Such correspondences are used to constrain the neural texture warping field that maps real space coordinates to texture space coordinates.
+which are then used to sample a coarse texture and a fine post-dependent neural texture from a trainable and canonical texture space. Finally, we combine the regular Gaussians, anchor Gaussians and body texture together via alpha compositing to form the final rendering for joint optimisation.
+We additionally propose an accelerated inference method of our model by removing all MLP curies for novel pose rendering. We first remove the MLP in neural texture by caching the fine texture on a fixed pose. We then replace the MLP texture warping with a homography determined through the anchor correspondences. Our accelerated inference can render at much higher FPS, as we require less number of Gaussian to represent a complicated body texture.
+Our method is able to achieve better performance in both self-re-enactment and cross-re-enactment task.

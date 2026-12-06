@@ -1,0 +1,68 @@
+{
+"content_sha256": "31a7da4af10fd969e3b4d39c05091d9800588099745bdf3e87603e0fba5fc5a2",
+"generated_at": "2026-05-07T18:57:45.881578Z",
+"generator": "conference_pipeline.iclr2025_live@v1",
+"schema_version": 1,
+"topics": [
+{
+"audio_dir": null,
+"decks_dir": null,
+"deep_analysis_path": "analysis/01_iclr_2025_proof.md",
+"fact_ranks_path": null,
+"fact_ranks_sha256": null,
+"figures_dir": null,
+"id": "01_iclr_2025_proof",
+"markdown_path": "analysis/01_iclr_2025_proof.md",
+"markdown_sha256": "ca82c818adb087feb7c4202a0b0e4bda5e19c08ea56e06853560db6b3ab2afd6",
+"number": 1,
+"slug": "iclr_2025_proof",
+"title": "ICLR 2025 Proof Topic"
+},
+{
+"analysis_profile": "deep-narrative-v1",
+"audio_dir": null,
+"citation_counts": {
+"extraction_record_ids": 16,
+"research_ids": 1,
+"vector_store_chunk_ids": 8
+},
+"decks_dir": "decks/02_model_architectures",
+"deep_analysis_path": "analysis/02_model_architectures.md",
+"deep_validation": {
+"detailed_subsection_count": 7,
+"forbidden_headings": [],
+"has_concise_references": false,
+"has_cross_references": true,
+"has_detailed_analysis": true,
+"has_executive_summary": true,
+"has_key_findings": true,
+"has_questions": true,
+"has_recommendations": true,
+"has_references_and_sources": true,
+"has_repeated_boilerplate": false,
+"has_slide_brief": true,
+"has_slide_seeds": false,
+"has_why_this_matters": false,
+"major_theme_count": 0,
+"reference_item_count": 60,
+"starts_with_source_basis": false,
+"status": "pass",
+"word_count": 4518
+},
+"fact_ranks_path": null,
+"fact_ranks_sha256": null,
+"figures_dir": null,
+"id": "02_model_architectures",
+"markdown_path": "analysis/02_model_architectures.md",
+"markdown_sha256": "64c5c189138f8e59c2602d2262b444f5e96663a52d66f02dde9778a990939659",
+"narrative_model": "gpt-5.5",
+"number": 2,
+"provenance_json_path": "analysis/provenance/02_model_architectures.json",
+"provenance_path": "analysis/provenance/02_model_architectures.md",
+"slide_brief_path": "analysis/slide_briefs/02_model_architectures.md",
+"slug": "model_architectures",
+"title": "Model Architectures"
+}
+],
+"workspace": "<redacted:path>"
+}

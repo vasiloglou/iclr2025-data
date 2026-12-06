@@ -1,0 +1,76 @@
+{
+"evidence_chain_version": "v1.5",
+"generated_at": "2026-05-10T23:38:24.883915Z",
+"run_id": "v151-iclr2025-topic2-local-analysis",
+"schema_version": 1,
+"topics": [
+{
+"analysis_profile": "deep-narrative-v1",
+"deep_analysis_path": "analysis/02_model_architectures.md",
+"deep_validation": {
+"detailed_subsection_count": 4,
+"forbidden_headings": [],
+"has_concise_references": false,
+"has_cross_references": true,
+"has_detailed_analysis": true,
+"has_executive_summary": true,
+"has_key_findings": true,
+"has_questions": true,
+"has_recommendations": true,
+"has_references_and_sources": true,
+"has_repeated_boilerplate": false,
+"has_slide_brief": true,
+"has_slide_seeds": false,
+"has_why_this_matters": false,
+"major_theme_count": 0,
+"reference_item_count": 24,
+"starts_with_source_basis": false,
+"status": "pass",
+"word_count": 2162
+},
+"extraction_record_ids": [
+"02_model_architectures:2Chkk5Ye2s",
+"02_model_architectures:9EqQC2ct4H",
+"02_model_architectures:OL44KtasKc",
+"02_model_architectures:e32cI4r8Eo",
+"03_training_optimization:KnoS9XxIlK",
+"03_training_optimization:XrsOu4KgDE",
+"03_training_optimization:eENHKMTOfW",
+"03_training_optimization:gU4ZgQNsOC",
+"04_representation_learning:BpyHIrpUOL",
+"04_representation_learning:ONfWFluZBI",
+"04_representation_learning:pXlmOmlHJZ",
+"04_representation_learning:wfLuiDjQ0u",
+"media:oral-31735:cache_acquisition-downloads_media_oral-31735_audio_raw.m4a",
+"media:oral-31737:cache_acquisition-downloads_media_oral-31737_audio_raw.m4a",
+"media:oral-31754:cache_acquisition-downloads_media_oral-31754_audio_raw.m4a",
+"media:oral-31772:cache_acquisition-downloads_media_oral-31772_audio_raw.m4a"
+],
+"markdown_path": "analysis/02_model_architectures.md",
+"matched_paper_ids": [
+"BPAZ6yW3K7",
+"odvSjn416y",
+"xgQfWbV6Ey",
+"ykuc5q381b"
+],
+"narrative_model": "mlx-community/Qwen3.5-27B-4bit",
+"provenance_json_path": "analysis/provenance/02_model_architectures.json",
+"provenance_path": "analysis/provenance/02_model_architectures.md",
+"research_ids": [
+"02_model_architectures#ec9d281c6274"
+],
+"slide_brief_path": "analysis/slide_briefs/02_model_architectures.md",
+"topic_id": "02_model_architectures",
+"vector_store_chunk_ids": [
+"media:oral-31735:cache_acquisition-downloads_media_oral-31735_audio_raw.m4a#5af1956028eb#chunk-000",
+"media:oral-31735:cache_acquisition-downloads_media_oral-31735_audio_raw.m4a#5af1956028eb#chunk-001",
+"media:oral-31737:cache_acquisition-downloads_media_oral-31737_audio_raw.m4a#f7608f23963f#chunk-000",
+"media:oral-31737:cache_acquisition-downloads_media_oral-31737_audio_raw.m4a#f7608f23963f#chunk-001",
+"media:oral-31754:cache_acquisition-downloads_media_oral-31754_audio_raw.m4a#5be2eba51257#chunk-000",
+"media:oral-31754:cache_acquisition-downloads_media_oral-31754_audio_raw.m4a#5be2eba51257#chunk-001",
+"media:oral-31772:cache_acquisition-downloads_media_oral-31772_audio_raw.m4a#489823e20ece#chunk-000",
+"media:oral-31772:cache_acquisition-downloads_media_oral-31772_audio_raw.m4a#489823e20ece#chunk-001"
+]
+}
+]
+}

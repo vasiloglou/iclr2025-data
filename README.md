@@ -1,12 +1,12 @@
 # iclr2025-data
 
-Public data release for `iclr2025-v1.0.0`.
+Public data release for `iclr2025-v1.1.0`.
 
 ## Release Facts
 
-- Bundle ID: `iclr2025-v1.0.0`
-- Source SHA: `7a00e2cb9d7d`
-- Licenses by family: CC-BY-4.0 (reader_catalog); CC-BY-NC-ND-4.0 (transcripts); MIT (presentation_manifest, presentation_markdown, presentation_payloads, presentation_pdfs, reader_text, taxonomy).
+- Bundle ID: `iclr2025-v1.1.0`
+- Source SHA: `6c23c971fa40`
+- Licenses by family: CC-BY-4.0 (analysis_reports, reader_catalog); CC-BY-NC-ND-4.0 (transcripts); MIT (presentation_manifest, presentation_markdown, presentation_payloads, presentation_pdfs, reader_text, taxonomy); as stated at the source (per item in each folder's index.jsonl) (redistributed_papers).
 - Repository policy: read-only public data mirror.
 - Live publication: operator-gated after dry-run receipts and staged public-tree safety checks pass.
 

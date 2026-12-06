@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "iclr2025 public data release iclr2025-v1.0.0"
+title: "iclr2025 public data release iclr2025-v1.1.0"
 message: "If you use this dataset, please cite this public release."
 type: dataset
-date-released: "2026-12-01"
+date-released: "2026-12-06"
 authors:
   - name: "Conference Pipeline Team"
-version: "iclr2025-v1.0.0"
+version: "iclr2025-v1.1.0"
 year: 2026
 url: "https://github.com/vasiloglou/iclr2025-data"
